@@ -1,0 +1,606 @@
+﻿key,source,target
+ST_TalkResult/TAKUMI_WIN_SEGMENT1,へぇー‥あんたの走りからは何かすごい力を感じるよ,
+ST_TalkResult/TAKUMI_WIN_SEGMENT2,"やっぱり勝ったんだな
+そんな気がしてたよ",
+ST_TalkResult/TAKUMI_WIN_SEGMENT3,"なんて速さだ‥
+あんたの走りは期待を裏切らないな",
+ST_TalkResult/TAKUMI_WIN_SEGMENT4,"今のあんたなら涼介さんの言ってた
+理論のゴールに限りなく近いんじゃないかな",
+ST_TalkResult/TAKUMI_BIGWIN_SEGMENT1,そりゃあ‥勝つよな,
+ST_TalkResult/TAKUMI_BIGWIN_SEGMENT2,もっと強い相手と戦ってもいいんじゃないかな,
+ST_TalkResult/TAKUMI_BIGWIN_SEGMENT3,"すっげえ‥やっぱり‥
+あんたならぶっちぎると思っていたよ",
+ST_TalkResult/TAKUMI_BIGWIN_SEGMENT4,"今のあんたなら涼介さんの言ってた
+理論のゴールに限りなく近いんじゃないかな",
+ST_TalkResult/TAKUMI_JUSTWIN_SEGMENT1,あっぶねー‥,
+ST_TalkResult/TAKUMI_JUSTWIN_SEGMENT2,ふぅ‥わりとギリギリだったな‥,
+ST_TalkResult/TAKUMI_JUSTWIN_SEGMENT3,"今の相手‥最後までついてくるなんてやるな
+でもあんたならきっと勝つかなって‥",
+ST_TalkResult/TAKUMI_JUSTLOSE_SEGMENT1,そんなに負けてたようにも見えねーけど‥,
+ST_TalkResult/TAKUMI_JUSTLOSE_SEGMENT2,惜しいけど悪くないバトルだったな,
+ST_TalkResult/TAKUMI_JUSTLOSE_SEGMENT3,"あんたなら勝てると思っていたんだけど‥
+相手があの速さならしょーがねーか‥",
+ST_TalkResult/TAKUMI_BIGLOSE_SEGMENT1,今の相手はさすがに強かったかもな‥,
+ST_TalkResult/TAKUMI_BIGLOSE_SEGMENT2,"ちょっと相手が強すぎたな‥
+戦う相手は慎重に選ばないと",
+ST_TalkResult/TAKUMI_BIGLOSE_SEGMENT3,"えらく不調みたいだな
+今日はまったりとしたバトルでもいいんじゃないかな？",
+ST_TalkResult/TAKUMI_MIDDLE_SEGMENT1,そんなに悪くないな,
+ST_TalkResult/TAKUMI_MIDDLE_SEGMENT2,集団に揉まれながらもいいバトルだったと思うよ,
+ST_TalkResult/TAKUMI_MIDDLE_SEGMENT3,"いいバトルだったな
+でも本当はあんたに勝ってほしかったよ",
+ST_TalkResult/IKETANI_WIN_SEGMENT1,すごい‥おまえの走りからは何かすごい力を感じるぜ,
+ST_TalkResult/IKETANI_WIN_SEGMENT2,"やっぱりすごいな！
+レベルが違いすぎて参考にならない！",
+ST_TalkResult/IKETANI_WIN_SEGMENT3,"なんて速さだ‥！
+おまえの走りは期待を裏切らないな‥！",
+ST_TalkResult/IKETANI_WIN_SEGMENT4,"まいったな・・おまえの走りは
+俺がもう理論をどうこう言えるレベルじゃねえぜ！",
+ST_TalkResult/IKETANI_BIGWIN_SEGMENT1,おまえならもっと強い走り屋と戦えるはずだぜ！,
+ST_TalkResult/IKETANI_BIGWIN_SEGMENT2,圧倒的じゃないか！もっと強いやつに挑んでみようぜ！,
+ST_TalkResult/IKETANI_BIGWIN_SEGMENT3,"オレの読みは的中だな！
+おまえならぶっちぎると思っていたぜ！",
+ST_TalkResult/IKETANI_BIGWIN_SEGMENT4,"まいったな・・おまえの走りは
+俺がもう理論をどうこう言えるレベルじゃねえぜ！",
+ST_TalkResult/IKETANI_JUSTWIN_SEGMENT1,いまのバトル‥ギリギリだったな！,
+ST_TalkResult/IKETANI_JUSTWIN_SEGMENT2,"うぉーっ！！
+こんなにアツいバトルを見せてくれるなんて！！",
+ST_TalkResult/IKETANI_JUSTWIN_SEGMENT3,"いまの相手は手強かったな！！
+それでもオレはおまえが勝つと信じていたぜ！！",
+ST_TalkResult/IKETANI_JUSTLOSE_SEGMENT1,惜しいけど悪くないバトルだったな,
+ST_TalkResult/IKETANI_JUSTLOSE_SEGMENT2,かなりいい勝負だったと思うぜ！次は勝とうな！,
+ST_TalkResult/IKETANI_JUSTLOSE_SEGMENT3,"おまえが負けるなんて‥
+なんだかオレまで悔しいぜっ！",
+ST_TalkResult/IKETANI_BIGLOSE_SEGMENT1,"ちょっと相手が強すぎたな‥
+戦う相手は慎重に選ばないと",
+ST_TalkResult/IKETANI_BIGLOSE_SEGMENT2,"おまえの実力はすげーけど
+やっぱり上には上がいるんだよな",
+ST_TalkResult/IKETANI_BIGLOSE_SEGMENT3,"おまえでもこういう時があるんだな
+たまにはまったりとドライブしようぜ！",
+ST_TalkResult/IKETANI_MIDDLE_SEGMENT1,集団に揉まれながらもいいバトルだったと思うよ,
+ST_TalkResult/IKETANI_MIDDLE_SEGMENT2,"いいバトルだったな！
+やっぱり集団の中でバトルするのって大変だよなー",
+ST_TalkResult/IKETANI_MIDDLE_SEGMENT3,"アツいバトルだったぜ！
+本当はおまえに勝ってほしかったけどな！",
+ST_TalkResult/KEISUKE_WIN_SEGMENT1,おまえ‥結構やるじゃねえか,
+ST_TalkResult/KEISUKE_WIN_SEGMENT2,おまえなら勝てると思っていたぜ,
+ST_TalkResult/KEISUKE_WIN_SEGMENT3,フッ‥当然の結果だな,
+ST_TalkResult/KEISUKE_WIN_SEGMENT4,"速ぇ・・悔しいが、おまえの方が先に
+アニキの理論を完成させちまうかもな",
+ST_TalkResult/KEISUKE_BIGWIN_SEGMENT1,"そんな相手で満足か？
+おまえならもっと強いヤツにも挑めるはずだぜ",
+ST_TalkResult/KEISUKE_BIGWIN_SEGMENT2,おまえはまだまだ上を目指せるな,
+ST_TalkResult/KEISUKE_BIGWIN_SEGMENT3,おまえに勝てるヤツなんてオレ以外にはいねえだろう,
+ST_TalkResult/KEISUKE_BIGWIN_SEGMENT4,"速ぇ・・悔しいが、おまえの方が先に
+アニキの理論を完成させちまうかもな",
+ST_TalkResult/KEISUKE_JUSTWIN_SEGMENT1,おいおい‥ヒヤヒヤさせるじゃねえか,
+ST_TalkResult/KEISUKE_JUSTWIN_SEGMENT2,"フッ‥なるほどな
+ギリギリの戦いでも強いタイプか",
+ST_TalkResult/KEISUKE_JUSTWIN_SEGMENT3,"フッ‥さぞかし肝を冷やしたんじゃねえか
+最終コーナー立ち上がったときからおまえの勝利は読めていたぜ",
+ST_TalkResult/KEISUKE_JUSTLOSE_SEGMENT1,そういう挑戦的な姿勢はキライじゃないぜ,
+ST_TalkResult/KEISUKE_JUSTLOSE_SEGMENT2,"おまえには才能があるはずだ
+こんなんで折れたりしねーよな",
+ST_TalkResult/KEISUKE_JUSTLOSE_SEGMENT3,"おまえが負けるなんて信じがたいぜ‥
+だけどこのバトルでおまえはまた強くなったはずだ",
+ST_TalkResult/KEISUKE_BIGLOSE_SEGMENT1,ちょっと相手が強すぎないか？,
+ST_TalkResult/KEISUKE_BIGLOSE_SEGMENT2,"どうしたんだ？
+らしくねーぜ",
+ST_TalkResult/KEISUKE_BIGLOSE_SEGMENT3,"強い相手に挑むのはいい姿勢だ
+だが自分の実力を知ることも大切だぜ",
+ST_TalkResult/KEISUKE_MIDDLE_SEGMENT1,まあそこそこってところだな,
+ST_TalkResult/KEISUKE_MIDDLE_SEGMENT2,"わるくはないけどな
+まだ上にいけるはずだ",
+ST_TalkResult/KEISUKE_MIDDLE_SEGMENT3,もう一踏ん張りすりゃあ勝てたと思うんだがな,
+ST_TalkResult/SAYUKI_WIN_SEGMENT1,ふーん‥なかなかやるじゃない,
+ST_TalkResult/SAYUKI_WIN_SEGMENT2,あんた才能あるんじゃない！？,
+ST_TalkResult/SAYUKI_WIN_SEGMENT3,"やるじゃん！
+この調子でどんどん勝ち進むわよ！",
+ST_TalkResult/SAYUKI_WIN_SEGMENT4,"やるじゃない・・公道を攻めるってことで
+あたしがもう理論とか語ってアドバイスできることはないわね！",
+ST_TalkResult/SAYUKI_BIGWIN_SEGMENT1,あんたならもっと強い走り屋と戦えるはずよ,
+ST_TalkResult/SAYUKI_BIGWIN_SEGMENT2,こんなにぶっちぎるなんてあんた大胆ねー,
+ST_TalkResult/SAYUKI_BIGWIN_SEGMENT3,"あたしの読みは的中したわ
+あんたならぶっちぎると思っていたのよ",
+ST_TalkResult/SAYUKI_BIGWIN_SEGMENT4,"やるじゃない・・公道を攻めるってことで
+あたしがもう理論とか語ってアドバイスできることはないわね！",
+ST_TalkResult/SAYUKI_JUSTWIN_SEGMENT1,"ヒヤヒヤしちゃったわー！
+なかなかアツいバトルを見せてくれるじゃないの",
+ST_TalkResult/SAYUKI_JUSTWIN_SEGMENT2,"ヒヤヒヤさせないでよー！
+あやうく大声あげそうになっちゃったじゃない！",
+ST_TalkResult/SAYUKI_JUSTWIN_SEGMENT3,"今の相手‥最後まであんたと戦えるなんてやるわね
+でもこうなったらあんたは絶対負けないのよね！",
+ST_TalkResult/SAYUKI_JUSTLOSE_SEGMENT1,惜しいけど悪くないバトルだったわね,
+ST_TalkResult/SAYUKI_JUSTLOSE_SEGMENT2,"あんたなら勝てると思っていたんだけど‥
+相手があの速さならしょーがないわね‥次は勝ちましょう",
+ST_TalkResult/SAYUKI_JUSTLOSE_SEGMENT3,"あーもー悔しいー！
+今度会ったら絶対に勝ちなさいよ！！",
+ST_TalkResult/SAYUKI_BIGLOSE_SEGMENT1,"ちょっと相手が強すぎたわね‥
+戦う相手は慎重に選ばないと",
+ST_TalkResult/SAYUKI_BIGLOSE_SEGMENT2,"ムチャな戦いするわねー
+あたしはもっと接近したバトルが見たいわ",
+ST_TalkResult/SAYUKI_BIGLOSE_SEGMENT3,"どうしたの？えらく不調じゃない
+今日はまったりとしたバトルでもいいんじゃないかしら",
+ST_TalkResult/SAYUKI_MIDDLE_SEGMENT1,集団に揉まれながらもいいバトルだったと思うわ,
+ST_TalkResult/SAYUKI_MIDDLE_SEGMENT2,"いいバトルだったわね！
+やっぱり集団の中でバトルするのって大変よねー",
+ST_TalkResult/SAYUKI_MIDDLE_SEGMENT3,"アツいバトルだったじゃない！
+本当はあんたが勝ってくれたら嬉しかったけどね",
+ST_TalkResult/WATARU_WIN_SEGMENT1,おまえの走りからは何かすごい力を感じるな,
+ST_TalkResult/WATARU_WIN_SEGMENT2,おまえの実力なら勝つと思ってたぜ,
+ST_TalkResult/WATARU_WIN_SEGMENT3,"何度見てもすげえや
+おまえの走りは毎度想像を超えてきやがる‥",
+ST_TalkResult/WATARU_WIN_SEGMENT4,"理論とかすっとばしてバカバカしいぐらいに速いな！
+峠で速い奴が一番カッコイイんだ‥イケてるぜ、お前！",
+ST_TalkResult/WATARU_BIGWIN_SEGMENT1,おまえならもっと強い走り屋と戦えるはずだ,
+ST_TalkResult/WATARU_BIGWIN_SEGMENT2,"フッ‥圧倒的じゃねえか
+そんな相手に満足してちゃあもったいねえな",
+ST_TalkResult/WATARU_BIGWIN_SEGMENT3,"オレの読みは的中だな
+おまえならぶっちぎると思っていたぜ",
+ST_TalkResult/WATARU_BIGWIN_SEGMENT4,"理論とかすっとばしてバカバカしいぐらいに速いな！
+峠で速い奴が一番カッコイイんだ‥イケてるぜ、お前！",
+ST_TalkResult/WATARU_JUSTWIN_SEGMENT1,"あっぶねー‥
+なかなかアツいバトルを見せてくれるじゃないか",
+ST_TalkResult/WATARU_JUSTWIN_SEGMENT2,"ヒヤッとしたぜ‥
+こういう展開でも勝つコツわかってんだな",
+ST_TalkResult/WATARU_JUSTWIN_SEGMENT3,"今の相手‥最後まで離れないなんてやるな‥
+でもおまえなら負けないと思っていたぜ",
+ST_TalkResult/WATARU_JUSTLOSE_SEGMENT1,惜しいけど悪くないバトルだったな,
+ST_TalkResult/WATARU_JUSTLOSE_SEGMENT2,"まあこんなときもあるだろう
+最後まで走りにかける情熱は感じたぜ",
+ST_TalkResult/WATARU_JUSTLOSE_SEGMENT3,"おまえなら勝てると思っていたんだけど‥
+相手があの速さならしょーがねーか‥次は勝とうぜ",
+ST_TalkResult/WATARU_BIGLOSE_SEGMENT1,"ちょっと相手が強すぎたな‥
+戦う相手は慎重に選ばねえと",
+ST_TalkResult/WATARU_BIGLOSE_SEGMENT2,えらく調子悪そうじゃねーか,
+ST_TalkResult/WATARU_BIGLOSE_SEGMENT3,"どうしたんだ？えらく不調じゃないか
+今日はまったりとしたバトルでもいいだろう",
+ST_TalkResult/WATARU_MIDDLE_SEGMENT1,集団に揉まれながらもいいバトルだったと思うぜ,
+ST_TalkResult/WATARU_MIDDLE_SEGMENT2,"悪くねえな
+もっと貪欲に前を取りに行ってもいいと思うぜ",
+ST_TalkResult/WATARU_MIDDLE_SEGMENT3,"いいバトルだったな！
+唯一残念なのはおまえが勝つという読みがはずれたことだぜ",
+ST_TalkResult/KENJI_WIN_SEGMENT1,へー！あんたなかなかやるな！,
+ST_TalkResult/KENJI_WIN_SEGMENT2,相変わらずやるなー！,
+ST_TalkResult/KENJI_WIN_SEGMENT3,あんたの快進撃は、まるで拓海を見てるみたいだな！,
+ST_TalkResult/KENJI_WIN_SEGMENT4,"あんたのなかにも何かの理論がきっとあるんだろうな
+オレにはまったく理解できない領域だぜ！",
+ST_TalkResult/KENJI_BIGWIN_SEGMENT1,なんてこった‥もっと強い走り屋を相手にできそうだな,
+ST_TalkResult/KENJI_BIGWIN_SEGMENT2,圧倒的だな！もっと拓海くらい強い奴に挑んじまいなよ,
+ST_TalkResult/KENJI_BIGWIN_SEGMENT3,"わかってたぜー
+あんたの走りにはだれもついて行けないってな",
+ST_TalkResult/KENJI_BIGWIN_SEGMENT4,"あんたのなかにも何かの理論がきっとあるんだろうな
+オレにはまったく理解できない領域だぜ！",
+ST_TalkResult/KENJI_JUSTWIN_SEGMENT1,ひぇーギリギリじゃねえか,
+ST_TalkResult/KENJI_JUSTWIN_SEGMENT2,かっこいい勝ち方するなーあんた！,
+ST_TalkResult/KENJI_JUSTWIN_SEGMENT3,"こんな白熱の戦いが見れるなんて！
+かっこよすぎるぜー！",
+ST_TalkResult/KENJI_JUSTLOSE_SEGMENT1,おしいじゃねーか　だけど次は勝てそうだな,
+ST_TalkResult/KENJI_JUSTLOSE_SEGMENT2,くぅー！手に汗握る展開だったんだけどなー,
+ST_TalkResult/KENJI_JUSTLOSE_SEGMENT3,"あぁっ！‥あんたが負けるなんて‥
+なんだかとても悔しい気持ちたぜ",
+ST_TalkResult/KENJI_BIGLOSE_SEGMENT1,"ちょっと相手が強すぎただろ
+戦う相手は慎重に選ばないとな",
+ST_TalkResult/KENJI_BIGLOSE_SEGMENT2,なるほどなー‥上には上がいるもんだなー,
+ST_TalkResult/KENJI_BIGLOSE_SEGMENT3,"まあこんなときもあるって！
+少なくともお前の走りが見れておれは勉強になったぜ",
+ST_TalkResult/KENJI_MIDDLE_SEGMENT1,こうやってみんなで走るの楽しいよな,
+ST_TalkResult/KENJI_MIDDLE_SEGMENT2,池谷やイツキを連れてこういったバトルしてみたいぜ,
+ST_TalkResult/KENJI_MIDDLE_SEGMENT3,"あんたみたいな強い走り屋でも
+こうやって波乱が起きるのが４台バトルのおもしろいとこだよな！",
+ST_TalkResult/NAKAZATO_WIN_SEGMENT1,オレにはわかった‥楽しみがまたひとつふえたぜ,
+ST_TalkResult/NAKAZATO_WIN_SEGMENT2,おまえの実力なら勝つと思ってたぜ,
+ST_TalkResult/NAKAZATO_WIN_SEGMENT3,"ったく‥おまえはつくづくすげえやつだぜ
+この衝撃は秋名のハチロクと戦ったとき以来だな",
+ST_TalkResult/NAKAZATO_WIN_SEGMENT4,"おまえにもあるんだろ？峠のバトルにおける理論ってやつが
+その理論は完成形に近いとオレは思っているぜ",
+ST_TalkResult/NAKAZATO_BIGWIN_SEGMENT1,"ちぎったらもったいねえだろ
+おまえならもっと強い走り屋と戦えるはずだ",
+ST_TalkResult/NAKAZATO_BIGWIN_SEGMENT2,次はもっとハイレベルなヤツに会えるといいな,
+ST_TalkResult/NAKAZATO_BIGWIN_SEGMENT3,"かなりスカっとしたけど
+オレはもっとアツいバトルが見てみたいぜ",
+ST_TalkResult/NAKAZATO_BIGWIN_SEGMENT4,"なるほどな‥オレにはわかったぜ
+おまえと競えるヤツなんてそうそういねえってことをな",
+ST_TalkResult/NAKAZATO_JUSTWIN_SEGMENT1,こういうひりつくバトルきらいじゃねえぜ,
+ST_TalkResult/NAKAZATO_JUSTWIN_SEGMENT2,"思わず見入ってしまったぜ‥
+こういったバトルがとても魅力的に感じるぜ",
+ST_TalkResult/NAKAZATO_JUSTWIN_SEGMENT3,"最終コーナーをインかアウトどこからいくのか
+完全に釘付けにされちまったぜ‥！",
+ST_TalkResult/NAKAZATO_JUSTLOSE_SEGMENT1,"気にするんじゃねえよ
+こういったアツいバトルには勝敗関係なく価値がある",
+ST_TalkResult/NAKAZATO_JUSTLOSE_SEGMENT2,"‥っ！すげえバトルだったぜ！
+こんなにシビれたのは久しぶりだぜ‥",
+ST_TalkResult/NAKAZATO_JUSTLOSE_SEGMENT3,"いいじゃねえか‥全力を出して負けたんだからな‥
+ウデをみがいてもう一度チャレンジしようぜ",
+ST_TalkResult/NAKAZATO_BIGLOSE_SEGMENT1,おいおいどうしたんだ？,
+ST_TalkResult/NAKAZATO_BIGLOSE_SEGMENT2,相手が強すぎたのかもな‥,
+ST_TalkResult/NAKAZATO_BIGLOSE_SEGMENT3,おまえにも調子が悪いときってのがあるんだな,
+ST_TalkResult/NAKAZATO_MIDDLE_SEGMENT1,いいバトルだったぜ,
+ST_TalkResult/NAKAZATO_MIDDLE_SEGMENT2,こういった波乱のレースも悪くねえな,
+ST_TalkResult/NAKAZATO_MIDDLE_SEGMENT3,いまのバトルはシビれたぜ,
+ST_TalkResult/SHINGO_WIN_SEGMENT1,"へぇ‥けっこうやるじゃねーか‥
+おもしろくなりそうだぜ",
+ST_TalkResult/SHINGO_WIN_SEGMENT2,"いいねえ‥ナイトキッズの後輩よりも
+見込みがありそうだぜ‥くっくっく",
+ST_TalkResult/SHINGO_WIN_SEGMENT3,"その走りで毅のヤツに痛い目見せてやりたいぜ
+ド肝を抜かすだろうな！くっくっく",
+ST_TalkResult/SHINGO_WIN_SEGMENT4,"オレとおまえの考え方は合わねーけどよ
+その‥なんだ‥素直にすげえと思ってるぜ",
+ST_TalkResult/SHINGO_BIGWIN_SEGMENT1,くっくっく　情けねえ相手だぜ,
+ST_TalkResult/SHINGO_BIGWIN_SEGMENT2,もっとデンジャラスなバトルが見たいもんだな,
+ST_TalkResult/SHINGO_BIGWIN_SEGMENT3,おまえに張り合えるヤツってそうそういないもんだな,
+ST_TalkResult/SHINGO_BIGWIN_SEGMENT4,"オレとおまえの考え方は合わねーけどよ
+その‥なんだ‥素直にすげえと思ってるぜ",
+ST_TalkResult/SHINGO_JUSTWIN_SEGMENT1,すごくデンジャラスな香りがしたぜ,
+ST_TalkResult/SHINGO_JUSTWIN_SEGMENT2,いい駆け引きするじゃねえか,
+ST_TalkResult/SHINGO_JUSTWIN_SEGMENT3,"オレと違って冷静な判断をしやがるなおまえは
+見事としかいいようがねえぜ‥！",
+ST_TalkResult/SHINGO_JUSTLOSE_SEGMENT1,"ったく‥いい子ちゃんだな
+別にどんな手をつかってもいいだろう",
+ST_TalkResult/SHINGO_JUSTLOSE_SEGMENT2,オレだったら仕留めていたと思うがな‥,
+ST_TalkResult/SHINGO_JUSTLOSE_SEGMENT3,"まあおまえの実力は‥認めてっから
+本当に強いヤツだったんだろうな",
+ST_TalkResult/SHINGO_BIGLOSE_SEGMENT1,"おいおい変な期待させやがって‥
+そんなもんか？",
+ST_TalkResult/SHINGO_BIGLOSE_SEGMENT2,仕留め甲斐のあるやつとバトルしようぜ,
+ST_TalkResult/SHINGO_BIGLOSE_SEGMENT3,なんだ？えらく調子わりぃじゃねーか,
+ST_TalkResult/SHINGO_MIDDLE_SEGMENT1,いいねえ！こういった混戦はオレの大好物だぜ,
+ST_TalkResult/SHINGO_MIDDLE_SEGMENT2,派手に暴れてんじゃねーか　くっくっく,
+ST_TalkResult/SHINGO_MIDDLE_SEGMENT3,"たまに思うんだけどよォ‥
+おまえに勝ってほしいってさ‥",
+ST_TalkResult/KYOICHI_WIN_SEGMENT1,ふん‥悪くねえだろう,
+ST_TalkResult/KYOICHI_WIN_SEGMENT2,いいバトルをするじゃねえか,
+ST_TalkResult/KYOICHI_WIN_SEGMENT3,"おまえの走りを見ているとオレの哲学も
+少し考え方を変えなきゃならねえと感じるぜ",
+ST_TalkResult/KYOICHI_WIN_SEGMENT4,"おまえにセミナーしてやれる立場でもなくなってしまったな
+フッ‥うれしい誤算ではあるがな",
+ST_TalkResult/KYOICHI_BIGWIN_SEGMENT1,悪くねえが‥そんなバトルで満足するなよ,
+ST_TalkResult/KYOICHI_BIGWIN_SEGMENT2,もっと強いライバルに挑んでみていいだろう,
+ST_TalkResult/KYOICHI_BIGWIN_SEGMENT3,涼介に匹敵するぐらいの走り屋がいればな‥,
+ST_TalkResult/KYOICHI_BIGWIN_SEGMENT4,"おまえにセミナーしてやれる立場でもなくなってしまったな
+フッ‥うれしい誤算ではあるがな",
+ST_TalkResult/KYOICHI_JUSTWIN_SEGMENT1,まったく‥ひやっとさせやがるぜ,
+ST_TalkResult/KYOICHI_JUSTWIN_SEGMENT2,少し焦りはしたが‥いいバトルだな,
+ST_TalkResult/KYOICHI_JUSTWIN_SEGMENT3,おまえなら勝てると思っていたぜ,
+ST_TalkResult/KYOICHI_JUSTLOSE_SEGMENT1,これがバトルってやつだ,
+ST_TalkResult/KYOICHI_JUSTLOSE_SEGMENT2,少しシミュレーションを変えておくべきだったな,
+ST_TalkResult/KYOICHI_JUSTLOSE_SEGMENT3,"なん‥だと‥
+オレのシミュレートから外れるとは‥",
+ST_TalkResult/KYOICHI_BIGLOSE_SEGMENT1,まだまだだな,
+ST_TalkResult/KYOICHI_BIGLOSE_SEGMENT2,伸びしろはあるがまだまだだ,
+ST_TalkResult/KYOICHI_BIGLOSE_SEGMENT3,今日はセミナーに切り替えるべきだろうか‥,
+ST_TalkResult/KYOICHI_MIDDLE_SEGMENT1,まあ‥合格ってところだな,
+ST_TalkResult/KYOICHI_MIDDLE_SEGMENT2,もう一踏ん張りほしいところだな,
+ST_TalkResult/KYOICHI_MIDDLE_SEGMENT3,惜しいぜ‥おまえなら勝てるとシミュレートしていたがな,
+ST_TalkResult/SEIJI_WIN_SEGMENT1,ほう‥やるなおめえ,
+ST_TalkResult/SEIJI_WIN_SEGMENT2,いい感じじゃねえか！,
+ST_TalkResult/SEIJI_WIN_SEGMENT3,まったくエンペラーにもおまえのようなヤツがいたらな！,
+ST_TalkResult/SEIJI_WIN_SEGMENT4,"京一の哲学に対してお前の理論も悪くねえと思っちまう！
+いつかオレも理解してえもんだ！",
+ST_TalkResult/SEIJI_BIGWIN_SEGMENT1,おいおい弱いものイジめはよくねーぞ,
+ST_TalkResult/SEIJI_BIGWIN_SEGMENT2,こんなもんかよ‥このコースの走り屋は,
+ST_TalkResult/SEIJI_BIGWIN_SEGMENT3,おまえと張り合えるのはオレと京一ぐらいじゃねえか？,
+ST_TalkResult/SEIJI_BIGWIN_SEGMENT4,"京一の哲学に対してお前の理論も悪くねえと思っちまう！
+いつかオレも理解してえもんだ！",
+ST_TalkResult/SEIJI_JUSTWIN_SEGMENT1,ひやっとさせてくれるぜ！,
+ST_TalkResult/SEIJI_JUSTWIN_SEGMENT2,いいバトルだったが汗が止まんねーぜまったく！,
+ST_TalkResult/SEIJI_JUSTWIN_SEGMENT3,"どっちが勝ったんだァ！？
+よし！おめえが勝ったんだな！",
+ST_TalkResult/SEIJI_JUSTLOSE_SEGMENT1,まあそこまで悪くはねえけどな,
+ST_TalkResult/SEIJI_JUSTLOSE_SEGMENT2,勝てると思ったんだがな,
+ST_TalkResult/SEIJI_JUSTLOSE_SEGMENT3,"おまえはエンペラーの人間じゃねえけどよォ
+なんだか悔しい気分だぜ",
+ST_TalkResult/SEIJI_BIGLOSE_SEGMENT1,もっとアクセル踏み込めよー,
+ST_TalkResult/SEIJI_BIGLOSE_SEGMENT2,調子が悪いのか？,
+ST_TalkResult/SEIJI_BIGLOSE_SEGMENT3,いつもみたいにおまえの快進撃見せてくれよー！,
+ST_TalkResult/SEIJI_MIDDLE_SEGMENT1,荒れてるねぇ　いいバトルだ,
+ST_TalkResult/SEIJI_MIDDLE_SEGMENT2,勝つにはもう少し足りねえな,
+ST_TalkResult/SEIJI_MIDDLE_SEGMENT3,いいバトルだけどよォ‥なんだかパッとしねえぜ,
+ST_TalkResult/RYOSUKE_WIN_SEGMENT1,噂通り悪くない走りだ,
+ST_TalkResult/RYOSUKE_WIN_SEGMENT2,ふっ・・ おまえなら勝てると思ってたよ,
+ST_TalkResult/RYOSUKE_WIN_SEGMENT3,"さすがだな
+ウチのチームのダブルエースに匹敵する走りかもな",
+ST_TalkResult/RYOSUKE_WIN_SEGMENT4,"長い間 作り続けた理論の一つの完成形・・
+おまえは それに限りなく近いサンプルの一つだ",
+ST_TalkResult/RYOSUKE_BIGWIN_SEGMENT1,"やるな
+その走りならもっと上を目指せるはずだ",
+ST_TalkResult/RYOSUKE_BIGWIN_SEGMENT2,"おまえの走り 気にいったぜ・・
+もっと広い世界に目を向けてもいいんじゃないか？",
+ST_TalkResult/RYOSUKE_BIGWIN_SEGMENT3,"さすがだな
+ウチのチームのダブルエースに匹敵する走りだ",
+ST_TalkResult/RYOSUKE_BIGWIN_SEGMENT4,"長い間 作り続けた理論の一つの完成形・・
+おまえは それに限りなく近いサンプルの一つだ",
+ST_TalkResult/RYOSUKE_JUSTWIN_SEGMENT1,"まだ粗はあるが・・
+悪くない走りだ",
+ST_TalkResult/RYOSUKE_JUSTWIN_SEGMENT2,"ギリギリの戦いを制したか・・
+この経験を糧にすれば おまえはもっと速くなれるはずだ",
+ST_TalkResult/RYOSUKE_JUSTWIN_SEGMENT3,"キリギリの戦いだったが よくやったな・・
+おまえ 本当にいい仕事したぜ",
+ST_TalkResult/RYOSUKE_JUSTLOSE_SEGMENT1,悪くない走りだ,
+ST_TalkResult/RYOSUKE_JUSTLOSE_SEGMENT2,"惜しい戦いだったな
+おまえなら この経験を糧にもっと速くなれるはずだ",
+ST_TalkResult/RYOSUKE_JUSTLOSE_SEGMENT3,"おまえが負けるとはな・・
+どうやら相手のほうが上手だったようだ",
+ST_TalkResult/RYOSUKE_BIGLOSE_SEGMENT1,"調子が悪いなんて
+走り屋の世界じゃ言いわけにならないぜ",
+ST_TalkResult/RYOSUKE_BIGLOSE_SEGMENT2,"どうした
+らしくないじゃないか？",
+ST_TalkResult/RYOSUKE_BIGLOSE_SEGMENT3,"強い相手に挑むのはいい傾向だ・・
+だが 自分の実力を知ることも大切だ",
+ST_TalkResult/RYOSUKE_MIDDLE_SEGMENT1,"完璧にはまだ遠いが・・
+見込みのある走りだ",
+ST_TalkResult/RYOSUKE_MIDDLE_SEGMENT2,"悪くないバトルだった
+どうすれば前をとれたか 考えてみろ",
+ST_TalkResult/RYOSUKE_MIDDLE_SEGMENT3,"惜しい試合だったな‥
+おまえなら 多台数のシミュレートもできるはずだ",
+ST_TalkResult/MAKO_WIN_SEGMENT1,"すごい・・
+碓氷峠の走り屋たちよりも速いかも・・",
+ST_TalkResult/MAKO_WIN_SEGMENT2,あなたなら勝てるんじゃないかなァって気がしてました,
+ST_TalkResult/MAKO_WIN_SEGMENT3,"やっぱりすごい・・
+昔あこがれてたあの人を思い出しちゃうなァ",
+ST_TalkResult/MAKO_WIN_SEGMENT4,"もうあたしには教えれることないですね
+こんど あなたの理論をあたしに教えてください",
+ST_TalkResult/MAKO_BIGWIN_SEGMENT1,"すごい・・
+あなたならもっと強い走り屋とも戦えるはずです",
+ST_TalkResult/MAKO_BIGWIN_SEGMENT2,"こんなに差をつけて勝てちゃうなんて
+さすがです",
+ST_TalkResult/MAKO_BIGWIN_SEGMENT3,"惚れ惚れするような走りでした
+あなたの実力なら 当然なのかもしれませんね",
+ST_TalkResult/MAKO_BIGWIN_SEGMENT4,"もうあたしには教えれることないですね
+こんど あなたの理論をあたしに教えてください",
+ST_TalkResult/MAKO_JUSTWIN_SEGMENT1,ヒヤヒヤするバトルでしたね・・,
+ST_TalkResult/MAKO_JUSTWIN_SEGMENT2,見ててヒヤっとしましたが いいバトルでした,
+ST_TalkResult/MAKO_JUSTWIN_SEGMENT3,"最後のせめぎ合い お見事です
+いいバトルでした",
+ST_TalkResult/MAKO_JUSTLOSE_SEGMENT1,惜しいバトルでしたね・・,
+ST_TalkResult/MAKO_JUSTLOSE_SEGMENT2,"いいバトルでしたけど 惜しかったですね・・
+次は勝てるはずです",
+ST_TalkResult/MAKO_JUSTLOSE_SEGMENT3,"あなたが負けちゃうなんて・・
+なんだかあたしまで悔しいです・・！",
+ST_TalkResult/MAKO_BIGLOSE_SEGMENT1,"ちょっと相手が強すぎましたね‥
+戦う相手は慎重に選ばないとですね",
+ST_TalkResult/MAKO_BIGLOSE_SEGMENT2,"すごい相手でしたね・・
+もっと速くなって リベンジしましょう",
+ST_TalkResult/MAKO_BIGLOSE_SEGMENT3,"調子が悪いみたいですね・・
+今日はまったりしたバトルでいいかもですね",
+ST_TalkResult/MAKO_MIDDLE_SEGMENT1,集団に揉まれながらもいいバトルでしたね,
+ST_TalkResult/MAKO_MIDDLE_SEGMENT2,"いいバトルだったと思います
+集団のなかでバトルするって大変ですね・・",
+ST_TalkResult/MAKO_MIDDLE_SEGMENT3,"すごい激しいバトルでしたね
+次はあなたが1位になれると信じています",
+ST_TalkResult/KAI_WIN_SEGMENT1,いいバトルだ  やるじゃねえか,
+ST_TalkResult/KAI_WIN_SEGMENT2,"いいバトルだ
+自信を感じる走りだったぜ！",
+ST_TalkResult/KAI_WIN_SEGMENT3,"相変わらずいい走りをするな！
+スキがないぜ！",
+ST_TalkResult/KAI_WIN_SEGMENT4,"理論とか置いといて ガキみたいにガムシャラな走りだったな！
+あんたが負ける理由を探すほうがむずかしいぜ・・！",
+ST_TalkResult/KAI_BIGWIN_SEGMENT1,"いい走りだ 自信持っていいぜ
+もっと強い相手に挑戦してもいいんじゃないか？",
+ST_TalkResult/KAI_BIGWIN_SEGMENT2,"圧勝じゃねえか
+オレが見てもホレボレする走りだったぜ",
+ST_TalkResult/KAI_BIGWIN_SEGMENT3,"相変わらずの走りだぜ！
+それだけ速けりゃ文句はねえ！",
+ST_TalkResult/KAI_BIGWIN_SEGMENT4,"理論とか置いといて ガキみたいにガムシャラな走りだったな！
+あんたが負ける理由を探すほうがむずかしいぜ・・！",
+ST_TalkResult/KAI_JUSTWIN_SEGMENT1,しびれるようなバトルだったな,
+ST_TalkResult/KAI_JUSTWIN_SEGMENT2,"あの展開でもしっかり勝つなんてな
+さすがだぜ",
+ST_TalkResult/KAI_JUSTWIN_SEGMENT3,"まったく ひやひやさせやがって
+あんたなら勝つとは思ってたけどな",
+ST_TalkResult/KAI_JUSTLOSE_SEGMENT1,惜しいな・・もう一歩だったな,
+ST_TalkResult/KAI_JUSTLOSE_SEGMENT2,"惜しいな・・
+これをバネにウデをみがくんだ",
+ST_TalkResult/KAI_JUSTLOSE_SEGMENT3,"しかたねえさ・・結果は結果・・
+あんたが全力を出したことはこのオレが認めるよ・・！",
+ST_TalkResult/KAI_BIGLOSE_SEGMENT1,"悪くないバトルだったぜ！
+もっと自信を持ってアクセルを踏みぬくんだ！",
+ST_TalkResult/KAI_BIGLOSE_SEGMENT2,"残念だったな・・
+けど あんたの挑戦する姿勢 きらいじゃないぜ",
+ST_TalkResult/KAI_BIGLOSE_SEGMENT3,"そんなもんじゃないはずだろ？
+自分の走りに不安を感じたら 勝負は負けだぜ",
+ST_TalkResult/KAI_MIDDLE_SEGMENT1,"集団でのバトルも経験の一つだ
+サーキットの世界じゃ3台以上は当たり前だからな！",
+ST_TalkResult/KAI_MIDDLE_SEGMENT2,"集団でのバトルは
+しかけるタイミングを見極められるかで勝負が決まるぜ",
+ST_TalkResult/KAI_MIDDLE_SEGMENT3,"いいバトルだったな
+あともう一押しができればサーキットでも通用するぜ",
+ST_TalkResult/DAIKI_WIN_SEGMENT1,ほう‥思ったよりはやるようだな,
+ST_TalkResult/DAIKI_WIN_SEGMENT2,なかなかやるようだな,
+ST_TalkResult/DAIKI_WIN_SEGMENT3,このまんま東堂塾のバトルに参加しても通用するかもな,
+ST_TalkResult/DAIKI_WIN_SEGMENT4,"相変わらずクレバーな走りをする奴だ
+きっとおまえの中で積み上げた理論があるんだろうな",
+ST_TalkResult/DAIKI_BIGWIN_SEGMENT1,ほう‥思ったよりはずっとまともそうだぜ,
+ST_TalkResult/DAIKI_BIGWIN_SEGMENT2,"そんな相手じゃ満足しないだろう？
+もっと強いやつでもいいんじゃないか？",
+ST_TalkResult/DAIKI_BIGWIN_SEGMENT3,"ったく・・
+このまんま東堂塾のバトルに参加しても通用するレベルだぜ",
+ST_TalkResult/DAIKI_BIGWIN_SEGMENT4,"相変わらずクレバーな走りをする奴だ
+きっとおまえの中で積み上げた理論があるんだろうな",
+ST_TalkResult/DAIKI_JUSTWIN_SEGMENT1,ギリギリだが・・思ったよりはやるようだな,
+ST_TalkResult/DAIKI_JUSTWIN_SEGMENT2,紙一重のチャンスをつかんだようだな,
+ST_TalkResult/DAIKI_JUSTWIN_SEGMENT3,"あの夜のバトルほどじゃないが・・
+ヒヤヒヤしたぜ",
+ST_TalkResult/DAIKI_JUSTLOSE_SEGMENT1,負けは負けだが・・思ったよりはやるようだな,
+ST_TalkResult/DAIKI_JUSTLOSE_SEGMENT2,"惜しいな・・
+悪くないバトルだった",
+ST_TalkResult/DAIKI_JUSTLOSE_SEGMENT3,"なぜ負けたのかを考えてそれを次のステップにつなげていく・・
+それが 東堂塾の精神だ",
+ST_TalkResult/DAIKI_BIGLOSE_SEGMENT1,"思ってたよりはレベルが高いが・・
+まだまだだな",
+ST_TalkResult/DAIKI_BIGLOSE_SEGMENT2,"相手のレベルが高いとわかっていれば
+それなりの対応ができるはずだ",
+ST_TalkResult/DAIKI_BIGLOSE_SEGMENT3,・・油断ってのが一番怖いんだぜ,
+ST_TalkResult/DAIKI_MIDDLE_SEGMENT1,集団にもまれながらのバトルも経験のうちだ,
+ST_TalkResult/DAIKI_MIDDLE_SEGMENT2,もうひと踏ん張り・・ってところか,
+ST_TalkResult/DAIKI_MIDDLE_SEGMENT3,"集団の中で前にでる技術を身につけると
+トモさんに近づけるかもな・・",
+ST_TalkResult/SAKAI_WIN_SEGMENT1,なるほど やるじゃないか,
+ST_TalkResult/SAKAI_WIN_SEGMENT2,いい駆け引きができてたと思うぜ,
+ST_TalkResult/SAKAI_WIN_SEGMENT3,"相変わらずやるな
+どうだ 東堂塾の練習に参加してみるか？",
+ST_TalkResult/SAKAI_WIN_SEGMENT4,"おまえらしいバトルだったな
+理論に裏付けられた駆け引きを感じたぜ",
+ST_TalkResult/SAKAI_BIGWIN_SEGMENT1,"やるじゃないか
+けど そんなバトルじゃ退屈だろ？",
+ST_TalkResult/SAKAI_BIGWIN_SEGMENT2,"おいおい 圧勝じゃないか
+もっと強い相手でもいいんじゃないか？",
+ST_TalkResult/SAKAI_BIGWIN_SEGMENT3,"おまえには物足りないんじゃないか？
+なんなら 東堂塾の練習に参加してみるか？",
+ST_TalkResult/SAKAI_BIGWIN_SEGMENT4,"おまえらしいバトルだったな
+理論に裏付けられた駆け引きを感じたぜ",
+ST_TalkResult/SAKAI_JUSTWIN_SEGMENT1,紙一重ってところだな,
+ST_TalkResult/SAKAI_JUSTWIN_SEGMENT2,"やるな
+ぎりぎりの展開を制するだけの技術はありそうだ",
+ST_TalkResult/SAKAI_JUSTWIN_SEGMENT3,"ふっ・・あの状況で勝つとはな
+おまえの勝ちへのこだわりを感じたぜ",
+ST_TalkResult/SAKAI_JUSTLOSE_SEGMENT1,"青いな・・
+だが 悪くない",
+ST_TalkResult/SAKAI_JUSTLOSE_SEGMENT2,"クリーンにスピードを競うだけがバトルじゃない
+相手の動きにどう対応するかの技術も必要なんだ",
+ST_TalkResult/SAKAI_JUSTLOSE_SEGMENT3,"惜しい試合だったな・・
+紙一重の場面での駆け引きを覚えると 一気に成長するぜ",
+ST_TalkResult/SAKAI_BIGLOSE_SEGMENT1,"ちょっと相手が強すぎたんじゃないか？
+戦う相手は慎重に選ぶんだ",
+ST_TalkResult/SAKAI_BIGLOSE_SEGMENT2,"おいおい・・調子が悪いのか？
+そんなもんじゃないだろ？",
+ST_TalkResult/SAKAI_BIGLOSE_SEGMENT3,"どうした？おまえらしくないな
+気持ちきりかえていけよ",
+ST_TalkResult/SAKAI_MIDDLE_SEGMENT1,"クリーンにスピードを競うだけがバトルじゃない
+集団のクルマをどう利用するかを考えるのも必要だぜ",
+ST_TalkResult/SAKAI_MIDDLE_SEGMENT2,"惜しい試合だったな・・
+おまえなら集団での駆け引きもこなせるはずだぜ",
+ST_TalkResult/SAKAI_MIDDLE_SEGMENT3,"ここぞという勝負どころで プッシュをかけるのがコツだ
+あのFDのドライバーみたいにな・・",
+ST_TalkResult/BUNTA_WIN_SEGMENT1,ま 普通だな,
+ST_TalkResult/BUNTA_WIN_SEGMENT2,まぁ あんたなら勝てるだろ,
+ST_TalkResult/BUNTA_WIN_SEGMENT3,"（イカン 血がさわぎ出した・・）
+（次のバトル しれっと自分で走ろーかな・・）",
+ST_TalkResult/BUNTA_WIN_SEGMENT4,"あんたの走りには理論もあるが・・
+年季がかった職人の世界を感じるな",
+ST_TalkResult/BUNTA_BIGWIN_SEGMENT1,"結局 ここでやれることを
+どれくらい他所（よそ）でもやれるかどうかさ",
+ST_TalkResult/BUNTA_BIGWIN_SEGMENT2,まぁ あんたなら余裕だろ,
+ST_TalkResult/BUNTA_BIGWIN_SEGMENT3,"（イカン 血がさわぎ出した・・）
+（そろそろ本気でこいつとバトルしてみるか・・）",
+ST_TalkResult/BUNTA_BIGWIN_SEGMENT4,"あんたの走りには理論もあるが・・
+年季がかった職人の世界を感じるな",
+ST_TalkResult/BUNTA_JUSTWIN_SEGMENT1,"あそこまでもつれてたら
+最後は運で決まるようなもんだ",
+ST_TalkResult/BUNTA_JUSTWIN_SEGMENT2,"気にくわねーな
+負けてないうちは　まだどっかに余裕が残ってるってことだろ",
+ST_TalkResult/BUNTA_JUSTWIN_SEGMENT3,"なんだ 勝ったのか・・　
+ボチボチ負けてみ　負けることから得るものは多いぜ‥",
+ST_TalkResult/BUNTA_JUSTLOSE_SEGMENT1,"あそこまでもつれてたら
+最後は運で決まるようなもんだ",
+ST_TalkResult/BUNTA_JUSTLOSE_SEGMENT2,"ギリギリ負けってところか
+わるくはねーと思ったけどな",
+ST_TalkResult/BUNTA_JUSTLOSE_SEGMENT3,"（勝とうが負けようが　どっちでもいいと思ってたけど）
+（なんか自分が負けるよりくやしいような気分だな・・）",
+ST_TalkResult/BUNTA_BIGLOSE_SEGMENT1,"おいおい調子悪いのか？
+秋名でオレと走った時はそんなんじゃなかったろ",
+ST_TalkResult/BUNTA_BIGLOSE_SEGMENT2,"調子悪いのか？
+ふつーに走れてりゃ負けやしねーだろ",
+ST_TalkResult/BUNTA_BIGLOSE_SEGMENT3,"（・・スランプか？）
+（まぁ 疑問と迷いをかかえこんだまま走りつづけてみるんだな）",
+ST_TalkResult/BUNTA_MIDDLE_SEGMENT1,まあまあだな,
+ST_TalkResult/BUNTA_MIDDLE_SEGMENT2,"ずいぶん もつれたバトルだったが・・
+まあ それはそれで得られるものはあるだろ",
+ST_TalkResult/BUNTA_MIDDLE_SEGMENT3,"集団のバトルでもやることはいっしょだ
+いつもどおり走れてりゃ負けやしねーだろ",
+ST_TalkResult/NATSUKI_WIN_SEGMENT1,"勝ったみたいだね！
+おめでとう！",
+ST_TalkResult/NATSUKI_WIN_SEGMENT2,"あいかわらず すごい！
+おめでとう！",
+ST_TalkResult/NATSUKI_WIN_SEGMENT3,"なんとなくあなたが勝つと思ってたよ！
+おめでとう！",
+ST_TalkResult/NATSUKI_WIN_SEGMENT4,"理論・・？とかは なつきはよくわかんないけど
+あなたからは拓海くんと似た雰囲気を感じるなァ・・",
+ST_TalkResult/NATSUKI_BIGWIN_SEGMENT1,"こんなに差をつけて勝っちゃうなんて・・
+すごい！（・・んだよね・・たぶん）",
+ST_TalkResult/NATSUKI_BIGWIN_SEGMENT2,"すごーい！
+なつきもなんかスカッとしたよー！",
+ST_TalkResult/NATSUKI_BIGWIN_SEGMENT3,"気持ちいいぐらい圧勝だね！
+なつきもめちゃめちゃ楽しかったよー！",
+ST_TalkResult/NATSUKI_BIGWIN_SEGMENT4,"理論・・？とかは なつきはよくわかんないけど
+あなたからは拓海くんと似た雰囲気を感じるなァ・・",
+ST_TalkResult/NATSUKI_JUSTWIN_SEGMENT1,"わー！ギリギリ！
+なつきもハラハラしちゃったよー！",
+ST_TalkResult/NATSUKI_JUSTWIN_SEGMENT2,"ギリギリだったね・・！
+なつきもハラハラしちゃったよー！",
+ST_TalkResult/NATSUKI_JUSTWIN_SEGMENT3,"ギリギリで勝っちゃうなんて！
+もおーかっこよすぎるー！",
+ST_TalkResult/NATSUKI_JUSTLOSE_SEGMENT1,"おしいーっ！
+すごくハラハラしちゃったよー！",
+ST_TalkResult/NATSUKI_JUSTLOSE_SEGMENT2,"おしいーっ！
+でも次は絶対勝てるよね！",
+ST_TalkResult/NATSUKI_JUSTLOSE_SEGMENT3,"惜しかったね・・
+なつきもブルーな気分・・",
+ST_TalkResult/NATSUKI_BIGLOSE_SEGMENT1,ちょっとー！あのクルマ速すぎるよー！,
+ST_TalkResult/NATSUKI_BIGLOSE_SEGMENT2,"もー！　もうちょっと手加減してくれてもいいのにー！
+あなたもそう思うよね！",
+ST_TalkResult/NATSUKI_BIGLOSE_SEGMENT3,"もしかして・・調子悪い・・？
+今日はまったりと走ってもいいんじゃないかな",
+ST_TalkResult/NATSUKI_MIDDLE_SEGMENT1,"・・
+（クルマいっぱいでよくわからなかった・・）",
+ST_TalkResult/NATSUKI_MIDDLE_SEGMENT2,あんなにクルマいっぱいの中で走るの大変そうだね・・,
+ST_TalkResult/NATSUKI_MIDDLE_SEGMENT3,"もうひと踏ん張り！
+次は絶対勝てるよね！",
+ST_TalkResult/NOBU_WIN_SEGMENT1,なかなかやるな・・あんた,
+ST_TalkResult/NOBU_WIN_SEGMENT2,いいバトルだったと思うぜ,
+ST_TalkResult/NOBU_WIN_SEGMENT3,"いい走りだったな
+さすがだよ・・",
+ST_TalkResult/NOBU_WIN_SEGMENT4,"実戦での状況適応能力が天才的に高い・・！
+見事としか言いようがないぜ・・",
+ST_TalkResult/NOBU_BIGWIN_SEGMENT1,相当やるな・・あんた,
+ST_TalkResult/NOBU_BIGWIN_SEGMENT2,"うまいな・・
+もっと強いやつでもいいんじゃないか？",
+ST_TalkResult/NOBU_BIGWIN_SEGMENT3,"すげえ・・
+・・ていうかヤバイぜ・・",
+ST_TalkResult/NOBU_BIGWIN_SEGMENT4,"実戦での状況適応能力が天才的に高い・・！
+見事としか言いようがないぜ・・",
+ST_TalkResult/NOBU_JUSTWIN_SEGMENT1,ギリギリだが・・思ったよりはやるようだな,
+ST_TalkResult/NOBU_JUSTWIN_SEGMENT2,紙一重のバトルだったな,
+ST_TalkResult/NOBU_JUSTWIN_SEGMENT3,"ぴったりはりつかれていたな・・
+ヒヤヒヤしたぜ・・",
+ST_TalkResult/NOBU_JUSTLOSE_SEGMENT1,惜しかったな・・,
+ST_TalkResult/NOBU_JUSTLOSE_SEGMENT2,"惜しかったな・・
+だが いいバトルだったぜ",
+ST_TalkResult/NOBU_JUSTLOSE_SEGMENT3,"ただ相手のドライバーが一枚上手だっただけさ
+敵ながら見事としか言いようがない・・",
+ST_TalkResult/NOBU_BIGLOSE_SEGMENT1,完敗だな・・,
+ST_TalkResult/NOBU_BIGLOSE_SEGMENT2,"相手が強すぎたかもな・・
+誤算だったぜ",
+ST_TalkResult/NOBU_BIGLOSE_SEGMENT3,オレのシミュレーションではありえない事態だ,
+ST_TalkResult/NOBU_MIDDLE_SEGMENT1,悪くないバトルだったぜ,
+ST_TalkResult/NOBU_MIDDLE_SEGMENT2,集団にもまれながらのバトルも経験のうちだぜ,
+ST_TalkResult/NOBU_MIDDLE_SEGMENT3,"もつれたな・・
+だが いいバトルだったぜ",
+ST_TalkResult/KYOKO_WIN_SEGMENT1,いいバトルだったね,
+ST_TalkResult/KYOKO_WIN_SEGMENT2,不思議・・充実した気分・・,
+ST_TalkResult/KYOKO_WIN_SEGMENT3,"すごいね・・
+やっぱレベルちがうって思っちゃう・・",
+ST_TalkResult/KYOKO_WIN_SEGMENT4,ドラテクって完成に近づくとこうなるものなの！？,
+ST_TalkResult/KYOKO_BIGWIN_SEGMENT1,あなたなら もっと強い相手とも戦えそうだね,
+ST_TalkResult/KYOKO_BIGWIN_SEGMENT2,"すごい・・
+もちろん全開にはほど遠いんだろうけど・・",
+ST_TalkResult/KYOKO_BIGWIN_SEGMENT3,"ウルトラスムーズ・・全くムダな動きがない・・
+何もかもレベルがちがう！！",
+ST_TalkResult/KYOKO_BIGWIN_SEGMENT4,ドラテクって完成に近づくとこうなるものなの！？,
+ST_TalkResult/KYOKO_JUSTWIN_SEGMENT1,ギリギリだったね,
+ST_TalkResult/KYOKO_JUSTWIN_SEGMENT2,ヒヤヒヤするバトルだったね・・,
+ST_TalkResult/KYOKO_JUSTWIN_SEGMENT3,"あーびっくりした
+心臓とまるかと思った・・",
+ST_TalkResult/KYOKO_JUSTLOSE_SEGMENT1,惜しかったね,
+ST_TalkResult/KYOKO_JUSTLOSE_SEGMENT2,"惜しかったね・・
+でも いいバトルだったと思うよ",
+ST_TalkResult/KYOKO_JUSTLOSE_SEGMENT3,"相手もすごかったね・・
+でも 次勝つのは 絶対あなただと思う・・",
+ST_TalkResult/KYOKO_BIGLOSE_SEGMENT1,あのヒト 速かったね・・,
+ST_TalkResult/KYOKO_BIGLOSE_SEGMENT2,あたし・・どうしていいのかわかんない・・,
+ST_TalkResult/KYOKO_BIGLOSE_SEGMENT3,"あたし くやしい・・
+逆の立場だったら 同じ気持ちになったと思う・・",
+ST_TalkResult/KYOKO_MIDDLE_SEGMENT1,あと少しだったね・・,
+ST_TalkResult/KYOKO_MIDDLE_SEGMENT2,集団にもまれちゃったね・・,
+ST_TalkResult/KYOKO_MIDDLE_SEGMENT3,"あと少しだったね・・
+あなたなら 集団の先頭を走れると思うよ",
