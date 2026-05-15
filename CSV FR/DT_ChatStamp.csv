@@ -1,0 +1,728 @@
+﻿key,source,target
+DT_ChatStamp/0_スタンプ名,よろしく！,Enchanté !
+DT_ChatStamp/1_スタンプ名,対戦お願いします。,Merci d’accepter le duel.
+DT_ChatStamp/2_スタンプ名,ありがとう！,Merci !
+DT_ChatStamp/3_スタンプ名,了解,Compris
+DT_ChatStamp/4_スタンプ名,どうも！,Salut !
+DT_ChatStamp/5_スタンプ名,はじめまして！,Ravi de faire ta connaissance !
+DT_ChatStamp/6_スタンプ名,いっちょやりますか！,Allons-y !
+DT_ChatStamp/7_スタンプ名,お世話になっております。,Merci pour votre soutien
+DT_ChatStamp/8_スタンプ名,安全運転で行こう！,Conduisons prudemment !
+DT_ChatStamp/9_スタンプ名,マッチングありがとう！,Merci pour le matchmaking !
+DT_ChatStamp/10_スタンプ名,OK！,OK !
+DT_ChatStamp/11_スタンプ名,頭文字Dサイコー！,"Initial D, c’est le top !"
+DT_ChatStamp/12_スタンプ名,Thank you,Merci
+DT_ChatStamp/13_スタンプ名,No Thank you,Non merci
+DT_ChatStamp/14_スタンプ名,いくぜっ！,C’est parti !
+DT_ChatStamp/15_スタンプ名,いくわよっ！,C’est parti !
+DT_ChatStamp/16_スタンプ名,全開バトルだ！,Bataille plein gaz !
+DT_ChatStamp/17_スタンプ名,全開でバトルよ！,Bataille à fond !
+DT_ChatStamp/18_スタンプ名,マジで行くぜ！,J’y vais sérieusement !
+DT_ChatStamp/19_スタンプ名,マジで行くわよ！,J’y vais sérieusement !
+DT_ChatStamp/20_スタンプ名,手加減してください‥,"Allez-y doucement, s’il vous plaît…"
+DT_ChatStamp/21_スタンプ名,手加減してね,"Vas-y mollo, hein"
+DT_ChatStamp/22_スタンプ名,ちょっと遊ぼうぜ,On s’amuse un peu ?
+DT_ChatStamp/23_スタンプ名,少し遊ばない？,On joue un peu ?
+DT_ChatStamp/24_スタンプ名,良い勝負をしよう！,Faisons une belle course !
+DT_ChatStamp/25_スタンプ名,良い勝負をしましょう！,Faisons une belle course !
+DT_ChatStamp/26_スタンプ名,アツいバトルをしよう！,Faisons une bataille chaude !
+DT_ChatStamp/27_スタンプ名,アツいバトルをしましょう！,Allons pour une bataille intense !
+DT_ChatStamp/28_スタンプ名,手加減なしで頼む！,"Pas de pitié, s’il te plaît !"
+DT_ChatStamp/29_スタンプ名,手加減なしでお願い！,"Pas de retenue, je t’en prie !"
+DT_ChatStamp/30_スタンプ名,このコースは得意だぜ！,Ce circuit est mon fort !
+DT_ChatStamp/31_スタンプ名,このコースは得意だわ！,Ce circuit est mon fort !
+DT_ChatStamp/32_スタンプ名,このコース苦手だ‥,Je ne suis pas à l’aise sur ce circuit…
+DT_ChatStamp/33_スタンプ名,このコース苦手なのよね‥,Je ne suis pas à l’aise sur ce circuit…
+DT_ChatStamp/34_スタンプ名,下りかぁ～‥,"Ah, une descente…"
+DT_ChatStamp/35_スタンプ名,上りかぁ～‥,"Ah, une montée…"
+DT_ChatStamp/36_スタンプ名,オレのクルマを見ろ！,Regarde ma voiture !
+DT_ChatStamp/37_スタンプ名,わたしのクルマを見なさい！,Regarde ma voiture !
+DT_ChatStamp/38_スタンプ名,いいクルマだね！,Belle voiture !
+DT_ChatStamp/39_スタンプ名,いいクルマでしょ！,"Elle est belle, hein ?"
+DT_ChatStamp/40_スタンプ名,ブーストON！,Boost ON !
+DT_ChatStamp/41_スタンプ名,ブーストOFF！,Boost OFF !
+DT_ChatStamp/42_スタンプ名,逆走だー！！,Contresens !!
+DT_ChatStamp/43_スタンプ名,ハンドルを右に！！,Tourne le volant à droite !!
+DT_ChatStamp/44_スタンプ名,しょーがねぇなー,Pas le choix…
+DT_ChatStamp/45_スタンプ名,しょーがないわねー,Pas le choix…
+DT_ChatStamp/46_スタンプ名,しっかりしてくれよ,"Reprends-toi, allez !"
+DT_ChatStamp/47_スタンプ名,しっかりしてちょうだい,"Reprends-toi, s’il te plaît !"
+DT_ChatStamp/48_スタンプ名,楽しもうぜ！,Amusons-nous !
+DT_ChatStamp/49_スタンプ名,楽しみましょう！,Amusons-nous !
+DT_ChatStamp/50_スタンプ名,あんたの走りに期待大！,J’attends beaucoup de ta conduite !
+DT_ChatStamp/51_スタンプ名,速いんだろうなァ,"Tu dois être rapide, hein ?"
+DT_ChatStamp/52_スタンプ名,かかって来いよ！,Viens te battre !
+DT_ChatStamp/53_スタンプ名,かかって来なさい！,Viens te battre !
+DT_ChatStamp/54_スタンプ名,ビビってんのかァ？,Tu flippes ou quoi ?
+DT_ChatStamp/55_スタンプ名,ビビってるのかしら,Tu aurais peur ?
+DT_ChatStamp/56_スタンプ名,ぶっちぎるぜ,Je vais te distancer !
+DT_ChatStamp/57_スタンプ名,おいおい、どうしたァ？,"Eh, qu’est-ce qui t’arrive ?"
+DT_ChatStamp/58_スタンプ名,騒がしいな‥,Quel vacarme…
+DT_ChatStamp/59_スタンプ名,またおまえかよ！,Encore toi !
+DT_ChatStamp/60_スタンプ名,またあなた‥？,Encore vous… ?
+DT_ChatStamp/61_スタンプ名,コーナー勝負！,Duel dans les virages !
+DT_ChatStamp/62_スタンプ名,ストレート勝負！,Duel sur la ligne droite !
+DT_ChatStamp/63_スタンプ名,楽しませてくれよ？,"Divertis-moi un peu, ok ?"
+DT_ChatStamp/64_スタンプ名,楽しませてちょうだい？,"Fais-moi plaisir, d’accord ?"
+DT_ChatStamp/65_スタンプ名,ぶっちぎるぜ！,Je vais te semer !
+DT_ChatStamp/66_スタンプ名,ぶっちぎるわよ！,Je vais te semer !
+DT_ChatStamp/67_スタンプ名,またあんたか！,Encore toi !
+DT_ChatStamp/68_スタンプ名,負ける気がしねえ！,Je ne sens pas que je vais perdre !
+DT_ChatStamp/69_スタンプ名,負ける気がしないわ！,Je n’ai pas l’impression de perdre !
+DT_ChatStamp/70_スタンプ名,やれやれ‥,"Pff, bon sang…"
+DT_ChatStamp/71_スタンプ名,どうしようもないわね‥,"Incorrigible, hein…"
+DT_ChatStamp/72_スタンプ名,楽しませてくれるのかしら？,Tu vas me divertir ?
+DT_ChatStamp/73_スタンプ名,やべー奴と当たっちまった‥,"Mince, je suis tombé contre un dur…"
+DT_ChatStamp/74_スタンプ名,やべー奴と当たっちゃった‥,"Mince, je suis tombée contre un dur…"
+DT_ChatStamp/75_スタンプ名,速そうなニオイがプンプンするぜ‥,Ça sent la vitesse à plein nez…
+DT_ChatStamp/76_スタンプ名,速そうなオーラ‥,Quelle aura de vitesse… (féminin)
+DT_ChatStamp/77_スタンプ名,先行させてやるよ,Je te laisse passer devant.
+DT_ChatStamp/78_スタンプ名,先行させてあげる,Je te laisse passer devant. (féminin)
+DT_ChatStamp/79_スタンプ名,50ｍ離してフィニッシュだ,Je finis avec 50 m d’avance !
+DT_ChatStamp/80_スタンプ名,50ｍ離してフィニッシュよ,Je finis avec 50 m d’avance !
+DT_ChatStamp/81_スタンプ名,っべ、苦手コースだ,"Oups, un circuit que je déteste…"
+DT_ChatStamp/82_スタンプ名,あら、苦手コースだわ,"Oh, un circuit que je déteste…"
+DT_ChatStamp/83_スタンプ名,勝てなくはない、かな‥？,Peut-être que je peux gagner… ?
+DT_ChatStamp/84_スタンプ名,勝てなくはない、かしら‥？,Peut-être que je peux gagner… ?
+DT_ChatStamp/85_スタンプ名,ふーん,Hm…
+DT_ChatStamp/86_スタンプ名,へぇー,Ah…
+DT_ChatStamp/87_スタンプ名,すごい！,Génial !
+DT_ChatStamp/88_スタンプ名,すごいすごい！,Super super !
+DT_ChatStamp/89_スタンプ名,さすが！,Comme prévu !
+DT_ChatStamp/90_スタンプ名,さすがだわ！,Comme prévu !
+DT_ChatStamp/91_スタンプ名,天才‥か？,Un génie… ?
+DT_ChatStamp/92_スタンプ名,天才、なの‥？,"Un génie, peut-être… ?"
+DT_ChatStamp/93_スタンプ名,手加減は必要か？,Faut-il que je retienne mes coups ?
+DT_ChatStamp/94_スタンプ名,手加減は必要かしら？,Faut-il que je me retienne ?
+DT_ChatStamp/95_スタンプ名,ムカついた！,Ça m’énerve !
+DT_ChatStamp/96_スタンプ名,なんのことかわかんねーよ‥,Je pige rien à ce que tu dis…
+DT_ChatStamp/97_スタンプ名,ミステリーツアー出発！,En route pour le Mystery Tour !
+DT_ChatStamp/98_スタンプ名,ラーメン大好き,J’adore les ramen
+DT_ChatStamp/99_スタンプ名,焼肉大好き,J’adore le yakiniku
+DT_ChatStamp/100_スタンプ名,お寿司大好き,J’adore les sushis
+DT_ChatStamp/101_スタンプ名,帰りたい‥,J’ai envie de rentrer…
+DT_ChatStamp/102_スタンプ名,金欠だ‥,Je suis fauché…
+DT_ChatStamp/103_スタンプ名,うわぁぁぁ！,Aaaah !
+DT_ChatStamp/104_スタンプ名,えげつねぇ‥,C’est violent…
+DT_ChatStamp/105_スタンプ名,ぎょえぇぇぇー,Beeeerk !
+DT_ChatStamp/106_スタンプ名,もう勘弁してくれ！,"Pitié, arrête !"
+DT_ChatStamp/107_スタンプ名,もう勘弁してちょうだい！,"Assez, s’il te plaît !"
+DT_ChatStamp/108_スタンプ名,もうおしまいだ‥,C’est fini pour moi…
+DT_ChatStamp/109_スタンプ名,もうおしまいよ‥,C’est fini pour moi…
+DT_ChatStamp/110_スタンプ名,大丈夫？,Ça va ?
+DT_ChatStamp/111_スタンプ名,大丈夫かしら？,Ça va ?
+DT_ChatStamp/112_スタンプ名,！！,!!
+DT_ChatStamp/113_スタンプ名,？,?
+DT_ChatStamp/114_スタンプ名,！？,!?
+DT_ChatStamp/115_スタンプ名,優しくしてね‥？,"Vas-y doucement, d’accord ?"
+DT_ChatStamp/116_スタンプ名,泣きそう‥,J’ai envie de pleurer…
+DT_ChatStamp/117_スタンプ名,泣いちゃった‥,"J’ai craqué, j’ai pleuré…"
+DT_ChatStamp/118_スタンプ名,そんな～,Oh non…
+DT_ChatStamp/119_スタンプ名,くそがっ！,Putain !
+DT_ChatStamp/120_スタンプ名,何だ、今のは！？,Qu’est-ce que c’était !?
+DT_ChatStamp/121_スタンプ名,がーーん,Choc total…
+DT_ChatStamp/122_スタンプ名,神サマ、そりゃないっすよォ！,"Seigneur, c’est pas possible !"
+DT_ChatStamp/123_スタンプ名,この勝負かったら、オレ‥,"Si je gagne ce duel, moi…"
+DT_ChatStamp/124_スタンプ名,この勝負勝ったら、わたし‥,"Si je gagne ce duel, moi…"
+DT_ChatStamp/125_スタンプ名,この勝負負けたら、オレ‥,"Si je perds ce duel, moi…"
+DT_ChatStamp/126_スタンプ名,この勝負負けたら、わたし‥,"Si je perds ce duel, moi…"
+DT_ChatStamp/127_スタンプ名,わからん！,Je comprends pas !
+DT_ChatStamp/128_スタンプ名,わかんない！,Je comprends pas !
+DT_ChatStamp/129_スタンプ名,うおー！,Wooooh !
+DT_ChatStamp/130_スタンプ名,キャー！,Kyaaah !
+DT_ChatStamp/131_スタンプ名,シートベルト締めた？,T’as mis ta ceinture ?
+DT_ChatStamp/132_スタンプ名,キンコン♪キンコン♪,*Ding dong ding dong*
+DT_ChatStamp/133_スタンプ名,ゴァアアアア！,Gwoaaaar !
+DT_ChatStamp/134_スタンプ名,ギャアァアア！！,Gyaaaah !!
+DT_ChatStamp/135_スタンプ名,ドッギャアァアア！！,Doogyaaaah !!
+DT_ChatStamp/136_スタンプ名,ドッ‥ドッ‥,Doki… doki…
+DT_ChatStamp/137_スタンプ名,ドン！,Boum !
+DT_ChatStamp/138_スタンプ名,パァン！,Pan !
+DT_ChatStamp/139_スタンプ名,ギャン！,Gyaaan !
+DT_ChatStamp/140_スタンプ名,ぼへーっ,Pffff…
+DT_ChatStamp/141_スタンプ名,よそ見したりして,Je regardais ailleurs…
+DT_ChatStamp/142_スタンプ名,へんな名前のクルマだな‥,Drôle de nom pour une bagnole…
+DT_ChatStamp/143_スタンプ名,アクセル踏むと走ります,"Si tu appuies sur l’accélérateur, ça roule"
+DT_ChatStamp/144_スタンプ名,ブレーキ踏むと止まります,"Si tu appuies sur le frein, ça s’arrête"
+DT_ChatStamp/145_スタンプ名,夢は終わらない,Le rêve ne s’arrête pas
+DT_ChatStamp/146_スタンプ名,セカンダリータービン止まってんじゃねーか,"Le turbo secondaire s’est arrêté, non ?"
+DT_ChatStamp/147_スタンプ名,大誤算だ,Erreur monumentale
+DT_ChatStamp/148_スタンプ名,右コーナーが下手くそだってことさ！！,Je suis nul dans les virages à droite !!
+DT_ChatStamp/149_スタンプ名,アウト・オブ・眼中,Hors de ma vue !
+DT_ChatStamp/150_スタンプ名,俺のRについて来れるか！？,Tu peux suivre ma R !?
+DT_ChatStamp/151_スタンプ名,奴は進化している,Ce gars progresse…
+DT_ChatStamp/152_スタンプ名,ハイパワーターボプラス4WD,Turbo haute puissance + 4 roues motrices
+DT_ChatStamp/153_スタンプ名,この条件にあらずんばクルマにあらずだ,"Sans ça, ce n’est pas une vraie voiture"
+DT_ChatStamp/154_スタンプ名,ハチロクだとぉ！？ふざけるなァ,Une Hachiroku !? Tu te fous de moi !?
+DT_ChatStamp/155_スタンプ名,またひとつ‥レベルアップしやがったか‥,Encore un niveau de plus…
+DT_ChatStamp/156_スタンプ名,アドレナリンどっぱどぱだ！！,L’adrénaline déborde !!
+DT_ChatStamp/157_スタンプ名,外から行かすかよ！！,Tu crois que je vais te laisser passer par l’extérieur !?
+DT_ChatStamp/158_スタンプ名,3‥２‥１‥,3… 2… 1…
+DT_ChatStamp/159_スタンプ名,GO！！,GO !!
+DT_ChatStamp/160_スタンプ名,岩の壁に突っ込むぞォ！！,On va s’écraser contre la paroi !!
+DT_ChatStamp/161_スタンプ名,どんなセオリーにも例外はあるさ‥！！,"À toute règle, il y a une exception !!"
+DT_ChatStamp/162_スタンプ名,今夜のバトルは伝説になる,Ce duel de ce soir sera une légende
+DT_ChatStamp/163_スタンプ名,勝負を決めに行くという、意思表示だぜ！,Ça montre bien que tu veux conclure ce duel !
+DT_ChatStamp/164_スタンプ名,速いクルマと遅いクルマの差は歴然,La différence entre une voiture rapide et une lente est flagrante
+DT_ChatStamp/165_スタンプ名,11000までキッチリ回せ,Monte bien jusqu’à 11 000 tours !
+DT_ChatStamp/166_スタンプ名,バカやってんじゃねぇ,Fais pas l’idiot !
+DT_ChatStamp/167_スタンプ名,オーバースピードだ！曲がれっこねぇ！,Trop de vitesse ! Ça passera jamais en virage !
+DT_ChatStamp/168_スタンプ名,掟破りの地元走りだ,Une conduite locale hors règles !
+DT_ChatStamp/169_スタンプ名,この勝負勝ったァ！！,Cette fois j’ai gagné !!
+DT_ChatStamp/170_スタンプ名,ようしわかったぞ！！こいつの弱点が‥！！,"Ça y est, j’ai trouvé son point faible !!"
+DT_ChatStamp/171_スタンプ名,話にならねえな‥その程度の車両感覚じゃ‥,Ça ne vaut rien… avec un tel manque de feeling de la voiture…
+DT_ChatStamp/172_スタンプ名,このルールのコツがわかったぞ！！,J’ai compris l’astuce de cette règle !!
+DT_ChatStamp/173_スタンプ名,死ぬ気で突っ込めぇ！！,Fonce comme si ta vie en dépendait !!
+DT_ChatStamp/174_スタンプ名,これはセミナーだ,Considère ça comme un séminaire
+DT_ChatStamp/175_スタンプ名,イケてるぜおまえ,"T’assures, mec"
+DT_ChatStamp/176_スタンプ名,板金７万円コースか‥,"70 000 yens de carrosserie, facile…"
+DT_ChatStamp/177_スタンプ名,ダブルクラッシュといこうぜ,Allons pour un double crash
+DT_ChatStamp/178_スタンプ名,峠センスのかたまりみたいな奴だぜ！,Ce gars est une masse de talent du tōge !
+DT_ChatStamp/179_スタンプ名,すげーな、空でも飛ぶんか？,"Incroyable, tu comptes voler aussi ?"
+DT_ChatStamp/180_スタンプ名,いい腕してやがるぜ！,T’as un bon coup de volant !
+DT_ChatStamp/181_スタンプ名,えらく煽られている気がするぜ‥,J’ai l’impression qu’on me colle grave…
+DT_ChatStamp/182_スタンプ名,この一戦に自らの真価を問う！,C’est dans ce duel que je vais prouver ma vraie valeur !
+DT_ChatStamp/183_スタンプ名,ゾクゾクするぜ、最高のゲームだ,"J’en frissonne, c’est le meilleur des jeux"
+DT_ChatStamp/184_スタンプ名,また来たのか,Encore toi ?
+DT_ChatStamp/185_スタンプ名,アクセル全開が四駆の基本だ！,"Tout donner à l’accélérateur, c’est la base des 4RM !"
+DT_ChatStamp/186_スタンプ名,ハイオク飲んでみるかーおめー,"Tu veux boire du super, toi ?"
+DT_ChatStamp/187_スタンプ名,このクルマの本当の限界を今からみせてやるから,Je vais te montrer les vraies limites de cette voiture !
+DT_ChatStamp/188_スタンプ名,すごくピュアーな気持ち‥,Je me sens tellement pur…
+DT_ChatStamp/189_スタンプ名,バックミラーなんて2度と見ない,Je ne regarderai plus jamais le rétro
+DT_ChatStamp/190_スタンプ名,峠で速いヤツが‥,Celui qui est rapide dans le tōge…
+DT_ChatStamp/191_スタンプ名,一番カッコイイんだ！！,C’est le plus stylé !!
+DT_ChatStamp/192_スタンプ名,うわッ緊張してきた‥,"Wouah, je commence à stresser…"
+DT_ChatStamp/193_スタンプ名,やればいいんでしょ！！,"D’accord, je le fais !!"
+DT_ChatStamp/194_スタンプ名,‥！！バカにして‥,Quoi !!? Tu te moques de moi…
+DT_ChatStamp/195_スタンプ名,ご‥ごめんなさい‥,D-désolé…
+DT_ChatStamp/196_スタンプ名,からかってやるか‥,Je vais me moquer un peu…
+DT_ChatStamp/197_スタンプ名,授業料は高くつくぜ？,Ça va te coûter cher en leçon
+DT_ChatStamp/198_スタンプ名,死にもの狂いで来いよ,Viens te battre à la vie à la mort !
+DT_ChatStamp/199_スタンプ名,ポリシーに反するんでね,Ça va contre mes principes
+DT_ChatStamp/200_スタンプ名,強いのか‥おまえ？,Tu es fort… toi ?
+DT_ChatStamp/201_スタンプ名,話しかけんな‥,Ne me parle pas…
+DT_ChatStamp/202_スタンプ名,オレには関係ないし,Ça ne me regarde pas.
+DT_ChatStamp/203_スタンプ名,だっせぇチューンしてんなよ,Ton tuning est ringard.
+DT_ChatStamp/204_スタンプ名,自分のテクが恐ろしい,Ma technique me fait peur.
+DT_ChatStamp/205_スタンプ名,私に敗北はありませんから,La défaite n’existe pas pour moi.
+DT_ChatStamp/206_スタンプ名,オォ‥エクセレント！！,Oh… excellent !!
+DT_ChatStamp/207_スタンプ名,う～ん、快感♪,"Mmm, quel plaisir ♪"
+DT_ChatStamp/208_スタンプ名,クルマに頼ってんじゃねぇ！！,Ne compte pas sur la voiture !!
+DT_ChatStamp/209_スタンプ名,借りを返すぜェ‥,Je vais te rendre la pareille…
+DT_ChatStamp/210_スタンプ名,さぁ　始めよう,"Allez, commençons."
+DT_ChatStamp/211_スタンプ名,スマートに終わらせるか,Finissons ça proprement.
+DT_ChatStamp/212_スタンプ名,ついてきたまえ,Suis-moi.
+DT_ChatStamp/213_スタンプ名,丁重にお断りするよ,Je refuse poliment.
+DT_ChatStamp/214_スタンプ名,あぁ‥倒したいわ～,Ah… j’ai trop envie de te battre~
+DT_ChatStamp/215_スタンプ名,クソガキがァ！！,Sale gamin !!
+DT_ChatStamp/216_スタンプ名,おう気取ってんなよ？,"Eh, fais pas le malin, ok ?"
+DT_ChatStamp/217_スタンプ名,ぶっ潰してやる‥！！,Je vais t’écraser !!
+DT_ChatStamp/218_スタンプ名,私にミスはありません,Je ne fais pas d’erreurs.
+DT_ChatStamp/219_スタンプ名,まあ‥いいでしょう,Bon… soit.
+DT_ChatStamp/220_スタンプ名,何か秘策がおありで？,Vous auriez quelque stratagème ?
+DT_ChatStamp/221_スタンプ名,オレを怒らせたな‥,Tu m’as mis en rogne…
+DT_ChatStamp/222_スタンプ名,冗談きついぜ,"Tu plaisantes, j’espère."
+DT_ChatStamp/223_スタンプ名,よろしく‥,Je compte sur toi…
+DT_ChatStamp/224_スタンプ名,データはとれている‥,J’ai les données…
+DT_ChatStamp/225_スタンプ名,どこで抜くか‥,Où le dépasser…
+DT_ChatStamp/226_スタンプ名,弱点が見当たらない！？,Je ne vois aucun point faible !?
+DT_ChatStamp/227_スタンプ名,オレに死角はない,Je n’ai aucun angle mort.
+DT_ChatStamp/228_スタンプ名,おまえの‥負けだ！！,C’est… ta défaite !!
+DT_ChatStamp/229_スタンプ名,少々攻めあぐねるか‥,J’ai un peu de mal à attaquer…
+DT_ChatStamp/230_スタンプ名,歓迎させてもらうぜ,Bienvenue à toi.
+DT_ChatStamp/231_スタンプ名,ガラじゃないんだが‥,"C’est pas mon genre, mais…"
+DT_ChatStamp/232_スタンプ名,こりゃあ手こずるか,Ça va être coriace.
+DT_ChatStamp/233_スタンプ名,これも仕事なんでな,Ça fait partie du boulot.
+DT_ChatStamp/234_スタンプ名,相手にとって不足はねえ,L’adversaire est à la hauteur.
+DT_ChatStamp/235_スタンプ名,一瞬でケリをつける！！,Je vais régler ça en un instant !!
+DT_ChatStamp/236_スタンプ名,ワンチャンものにするぜ,Je vais saisir ma chance.
+DT_ChatStamp/237_スタンプ名,気圧されるな‥,Ne te laisse pas intimider…
+DT_ChatStamp/238_スタンプ名,Show timeッ！！,C’est le show time !!
+DT_ChatStamp/239_スタンプ名,Come on baby,"Allez, bébé."
+DT_ChatStamp/240_スタンプ名,Let's party！,Faisons la fête !
+DT_ChatStamp/241_スタンプ名,Oh my god‥,Oh mon dieu…
+DT_ChatStamp/242_スタンプ名,やめてよ‥そういうの,Arrête… ce genre de choses.
+DT_ChatStamp/243_スタンプ名,無駄なことはやめておけ,Évite les gestes inutiles.
+DT_ChatStamp/244_スタンプ名,嘘つき‥！！,Menteur !!
+DT_ChatStamp/245_スタンプ名,嫌‥怖い‥,Non… j’ai peur…
+DT_ChatStamp/246_スタンプ名,Get Ready！！,Prépare-toi !!
+DT_ChatStamp/247_スタンプ名,Good job！！,Beau travail !!
+DT_ChatStamp/248_スタンプ名,Un cool‥,Pas cool…
+DT_ChatStamp/249_スタンプ名,DACでもよろしく！,"Même sur DAC, je compte sur toi !"
+DT_ChatStamp/601438E845AE3EFE74D6CE9E4F06DB79,たとえ悪魔でも、オレはコイツがいい,"Même si c’est un démon, c’est elle que je veux."
+DT_ChatStamp/515ACC82477065E30119BEAF814DBCAF,いくら拒否してもオレはお前だ悪魔のＺッ,"Tu auras beau me rejeter, je suis toi, Devil Z !"
+DT_ChatStamp/2CCC3A9440C0057A4BACD9AA10A653CD,ーーー誰もブラックバードの前を走らせないーーー,— Personne ne roulera devant Blackbird —
+DT_ChatStamp/37A4875944DDCD3736840E9597B75A5A,撃墜させてもらおう,Permets-moi de t’abattre.
+DT_ChatStamp/4C7D0ADE4DBE310A52DA05AF1A264669,走り続けてきた経験とプライドにかけて,Au nom de mon expérience et de ma fierté de pilote.
+DT_ChatStamp/C86A4DB6432DB6AD5965B1A1F23D31A8,全部つぎ込んでるからですヨ,"Parce que j’y mets absolument tout, tu vois."
+DT_ChatStamp/60143CFE42CFA978483BDEB381E32842,それがお前の竜になるのか？,Ça fera de toi un dragon ?
+DT_ChatStamp/BB31E6854BD417945E3753A7D86CFC1C,そこまでいってこそわかる世界がある,Il y a un monde qu’on ne comprend qu’en allant jusque-là.
+DT_ChatStamp/3E493CC649AB959624489194F6304834,いーからブン回してくれや　兄サン♡,"Peu importe, fais-la hurler, grand frère ♡"
+DT_ChatStamp/AB23A2C043F6BE56522CDFA4DB3FFE97,とんでもねえ　絶好調だヨ,"C’est dingue, je suis en pleine forme."
+DT_ChatStamp/C371F0EC40B92843FC5190BB85E2789E,くくく・・,Heh heh heh…
+/5C48CB45455A56BEF4867E86B824C654,案外行儀がいいというか‥,"Étonnamment, tu es plutôt correct…"
+/33F3A74D4EF0A92885382EB1D69E34C0,すごい奴だぜ‥,Quel type incroyable…
+/8ACF90F44C9253EFA6126DA704E932C1,オレはのれてるんだ‥,Je suis dans le rythme…
+/B59B9C604BC4F7FD195754A5DC162ABD,最高の走りができてる‥,Je suis au top de ma conduite…
+/87588ACA491E86C59DFB53AFC8410D56,どうなってやがる！？,Qu’est-ce que c’est que ce délire !?
+/85E8702C46538C144E48A89654482C94,いったいなんなんだこいつ‥！？,"Mais c’est quoi, ce gars… !?"
+/FDFA6B4F4641FFB64B5810B005BEC365,いったいどんな走りなのか！！,"C’est quoi, ce style de conduite !!"
+/D46A55EF470B76DE96807E93979EC3F7,オレとどこがちがうのか‥,En quoi est-il différent de moi…
+/3EE08EFD42C27B2F7EE366AE2CA14A62,ゆずらねえぜオレは！！,Je ne céderai pas !!
+/53F9A1B147B82079592CF3B2A9643C13,な・ん・だ・と・ォ,Quoi… !?
+/7EE2E86E4BA9FE41EEEB91A88A564AB0,どこを走ってんだァ！？,Où est-ce que tu roules !?
+/398879EE44134B29A1FDFC9C45E14A37,オレ夢でも見てんのか‥？,Je rêve ou quoi… ?
+/991345D74AEA194A321254AA034C36B8,今のは何だ‥,"C’était quoi, ça…"
+/E8E3C9EC477096E995DFF1BFADFFAC5E,何が起こった！？,Qu’est-ce qui s’est passé !?
+/62CE96844FBA0E209F0EE18E2727DC02,かんたんには負けねーぞ‥,Je ne perdrai pas si facilement…
+/9CD8F82545516910FB7A47BE9FFE1FCB,無理するさ！！,Bien sûr que je vais forcer !!
+/299D782F4AD9B41B5043B19063A62D79,絶対の自信があるってのか‥,"T’aurais une confiance absolue, hein…"
+/9FCF68F24D5FB6580B9732B95A7E5DC4,今までの相手とは格がちがう,Il est d’un tout autre calibre que les précédents.
+/061F3F404AF0FB0285C4C2A62FF6AE13,ヒルクライムは馬力（パワー）だ,"En montée, c’est la puissance qui compte."
+/C279A02046C1115D5C406183F8B95E61,ストレートはオレの方が伸びる,"Sur la ligne droite, j’ai plus d’allonge."
+/101CA4E147A5A82AA8B56787D5C4D475,な‥にィ,Qu… quoi ?
+/2A01507A404A6F942141CC9E293A41C0,かっとびヒルクライム！！,Hillclimb à fond !!
+/63E4CF994A9332E48FD4ACAFE0605AE6,オレはオレのやり方で行く！！,Je fais à ma manière !!
+/C8029DAD4044B32C03ECE18BA164932F,地味すぎらァ,Beaucoup trop discret…
+/5BA604B44975FEF44EB2C1842FA6CEAC,格段に進歩している‥,Il s’améliore à pas de géant…
+/0A2D4C764D9942E5C43A679A4A78686F,ようし準備OKだ！！,Bien ! Prêt !!
+/6D6C85A847961E82B9DCB291F2784BF8,なんなんだ‥この空気は,C’est quoi… cette ambiance ?
+/56ABDB094AC8FBDB629E9CAA870D3E54,すげ‥えや,Incroyable…
+/D03AA9504D1346764F5E98B23C7BFE74,いちかばちかの大バクチさ‥,C’est un pari quitte ou double…
+/B8D72D554D17802906475DA6F1976515,とんでもない思い上がりだぜ！！,Quelle arrogance insensée !!
+/9D815A1E451A05493D7327A33DF95911,青いな‥,Tu es encore naïf…
+/4FB7A38D495B0E6BFBCFBB9FC841BD19,こんなのはほんのあいさつがわりだぜ‥,Ce n’est qu’un amuse-bouche…
+/0164AE344470762CEE03CAA38E8E90BA,絶対逃がさねーぞォ,Je ne te laisserai absolument pas t’échapper !
+/8207DC3047452A1E87C252B9F2C6EF71,運命のイタズラとしか言いようがないぜ‥,On ne peut appeler ça qu’un caprice du destin…
+/656E708845FF7F4BBD209796D94238C8,オレの仕掛けた罠は‥,Le piège que j’ai tendu…
+/B0F84D2545ED1581C5DB75AA347CC656,もうはじまってるんだぜ‥‼,a déjà commencé !!
+/F1B9B0A540B1F910954489B3B6F14197,だが‥それが命取りだ‼,Mais… ce sera ta perte !!
+/CA1CBBFB44CBD76FF372959D0B26F8CF,ブレーキングがうまいんですよ,"Il freine très bien, vous savez."
+/B334EF914A3661E081A48B9D939DD164,天地がひっくり返ってもありえない‼,"Impossible, même si le ciel et la terre s’inversaient !!"
+/53D68AD14BBF35B1A1AEE2A332FB6EEF,なにをやってんだオレは‥,"Mais qu’est-ce que je fais, moi…"
+/8927A3374DD1CBF726EF53ABFF345FF6,情けねえ‥,Pathétique…
+/316850AA4C97F4CA9A5F29A8C2789077,どこまでガマンできるか見ものだぜ‼,Voyons jusqu’où tu peux tenir !!
+/5A1D228F47D2C20F3DF6419A3FC57FEB,少なからずショックだぜ‥,Je suis un peu choqué…
+/0E84A0824CAFF7D4986B218A2DAE11B4,オレはこのコースでは百戦錬磨だ‼,"Sur ce circuit, je suis un vétéran aguerri !!"
+/F3C949824919AEF7D6F0A080B0999B32,考え中‥,Je réfléchis…
+/2120C43441D424DC104BB787BF4F8FC1,ヤバい！,Merde ! / Oups !
+/6C6327F74D6885F44F3519AB3AC92CD3,マジ！？,Sérieux !?
+/7B7634C64DC54B59664BAC8B224BAF92,初心者です,Je suis débutant.
+/9F3803F74D05A929EEF251A4AF25F849,ランカーです,Je suis classé.
+/D49337C54800B28C395BEC9DB439C78F,下り専門です,Je suis spécialisé en descente.
+/17EEFE7B4B3DECD9DF3B439DDAC652FB,上り専門です,Je suis spécialisé en montée.
+/7447C2384FF664157D0441B96D98F369,オールラウンダーです,Je suis polyvalent.
+/BBFD0241407DAF5B5FA7EBAA0DA452EF,激アツ！！,Super chaud !!
+/559C74B342779FFC55CB20BC3AD31385,わかる,Je comprends.
+/D2CBA91540EFE4BCD4EB11897B4D660D,それな！,Exactement ! / C’est ça !
+/D6B694D6459DAD4B170D14A484158CC2,テンションMAX,Énergie au max !
+/6D240C4E49FB510B50EA749B0E6F7F9C,成長途中なんです！,Je suis encore en progrès !
+/46CF7D1F48632E5A591BB8A31C78A4F0,やっほー,Coucou !
+/380919604F7A9F6F63FCC18CDA093D99,ういっす,Yo !
+/211452CF4D822F84AD6E7C991B3EE9A5,ばっちこーい！,"Allez, je suis prêt !"
+/F39F2DE54FA28CABBFAB5DA87868672C,夜道には気を付けるんだな,Fais gaffe la nuit sur la route.
+/02A3A8C84D3990715F23DEA6A37D2F53,そういうときもある。,Ça arrive…
+/0EC7921243870BEDB9A4E5AB9C134EFB,おなかすいた,J’ai faim.
+/2CA25B2344555189CCC8489FA51B07F2,撮影してもいい？,Je peux filmer ?
+/DD9227474DD03AEE32239FB266799B18,いいよ！,"Oui, vas-y !"
+/E2209603408532A7DC1ADEA334C7324B,ダメです,"Non, désolé."
+/04EF2EC042AC38F1676981B5300E3A6B,エモいね,C’est émouvant / trop stylé.
+/4B91E98A40BACEF0164AA8A6046AC745,詰んだ詰んだ,"Je suis bloqué, c’est foutu."
+/D45DA6F145D44F140643F7A7D5E9C136,最高かよ！,Trop bien !
+/9DFA76E148C3E5848C18C28F1BABF691,自信はあります,J’ai confiance.
+/77866B674FCB533165376ABAC0092B84,終わり良ければすべて良し,Tout est bien qui finit bien.
+/79AE2F414816B7EDF91C62B847829831,あったまってる？,T’es énervé ?
+/BDEC56DE47CBDDBC0C26B38EB5E6CD0D,いいコースだねぇ,"Beau circuit, hein."
+/93938F244B942A8D4CCFEDB3A874BBBE,まあおちつけよ,"Allez, calme-toi."
+/54EB27DD47611513386D849E049B6E67,まるで成長していない‥,Aucune progression…
+/05925872437CD3C189F2F69BEE870F35,それはライン越えてるからな！？,"Là, tu vas trop loin, hein !?"
+/00C315AF4D90FF20590389B9752EA341,オイふざけんなよ！！,"Eh, déconne pas !!"
+/DFFF6C9C4187C3CAB3980F8042F4EA2D,DACの秋,L’automne de DAC
+/E47CDAE544EBFA366848A6A04BD845E6,今夜は鍋かな～,"Ce soir, on fait un nabe ?"
+/27937AF9475ABAEBD8A672BD5DCD5950,寒くなったなぁ,Il commence à faire froid.
+/E9F3E03C4571F9413CE074A29E25802D,残暑が厳しい,La chaleur de fin d’été est rude.
+/F89E23854B5A0C5C8CB27C9D2786EBAF,月が綺麗ですね,"La lune est belle, tu sais."
+/2E0D31FD4821D39EE1BEDBAC4058F223,布団が恋しい,Mon futon me manque.
+/50362A0F40D535B26D614A9761D0EAE4,お菓子くれなきゃイタズラするぞ！,Des bonbons ou un sort !
+/83A0466648F0AD67BD2D6A821EADFCA3,他に予定ないの？,T’as rien d’autre de prévu ?
+/4B3CC9744F27383569B98DBEDF1A1CBE,あけましておめでとう,Bonne année !
+/1B862B9F4E321CC10732389D57B5666A,今年もよろしく！,Bonne année à toi aussi !
+/F8F92D914E64CA700EEFA689241CB718,鯖！鮭！秋刀魚！,Maquereau ! Saumon ! Poisson-sabre !
+/4CB0CC544A57215B25640CA47BCC7F47,お年玉ください！,Donne-moi une étrenne !
+/56FF93C242BC57C357A8F2A9C17620F1,雨降りそう,On dirait qu’il va pleuvoir.
+/4CF0862E4295C7FCFE7CC58683EAF942,雪降りそう,On dirait qu’il va neiger.
+/7239A924447828D4939F02A87B61692E,本日はお日柄も良く‥,En ce jour faste…
+/1B866D6048134E369127D89027281103,雪で前が見えないな‥,Je ne vois rien avec la neige…
+/857C58254DF1F11DE765FDA177C2C83C,紅葉シーズン到来,C’est la saison des feuilles rouges !
+/9D3A6E39409CE2000CDC23AA4EC5A85F,次シーズンまで冬眠します,En hibernation jusqu’à la prochaine saison.
+/BF50E7314452B2C4504706B3479A2B64,乾燥注意,Attention à la sécheresse.
+/9DB6C89142209A18C0EB6F9F932B1747,大寒波！,Vague de froid !!
+/1DB66D114C1643524B84B2A3C5197FB1,外は寒いがバトルはアツい,"Il fait froid dehors, mais la bataille est chaude !"
+/C1C32A724D92F4C4651E65BFF4700C97,なんとー！,Quoiii !?
+/63B116184429E1CD936FD68F89673172,真剣勝負,Duel sérieux.
+/7E31C85A4B036BD89B88B2BB107F3D4D,全速前進！,En avant toute !
+/290D165E4973B50E1A8F3C9B9F456DE4,押して引くぅ！,J’avance et je recule !
+/5F2D6289433E1108FB61CBA963D250C4,ドライブレコーダー録画中,Dashcam en enregistrement.
+/83DE8BFD4FF882A2DB8D39B2E02E901C,予測不可能！！,Impossible à prévoir !!
+/9B30BF1F48FDBFD9235DA7A39271F9E8,お先に失礼,"Excuse-moi, je passe devant."
+/6E3EC2CE4E9236BA2F8AE2841B356D4D,逆走注意,Attention au contresens.
+/9186AD2A44BA49CCE2F0FAB3CB2F392E,さあさあ始まりますよぉ～,"Allez allez, ça commence !"
+/F7FCE33848AF35E0844E03B7CC3CA5CD,いいぞ勝てる勝てる,"Bien, tu peux gagner !"
+/394D03324003BDBD70EA639DEB5FEFC3,落ちついていこう,Restons calmes.
+/8370EB4B4C55A9F98AFF31AAF038707B,力が欲しい！！,Je veux de la puissance !!
+/68BE7AF74BA57968D0DB46996152E226,メシウマ,"Délicieux (schadenfreude : ""ton malheur est mon festin"")."
+/CA44B46D4188C7401A43148FCD933F26,量産型です,Je suis un modèle de série.
+/EF3FF0794F9280BC21B0DDB75A7BFAD7,空気悪くね？,"L’ambiance est pourrie, non ?"
+/248A332D44259C623A7108AC06C711C0,ッスーー,Ffffhh.
+/6BE0DD044BDE177DFB797A95F0B6315F,返事助かる,Merci pour la réponse.
+/5189B6EF4514E6B7E88596A0CB77F890,圧がすごい‥,Quelle pression…
+/80B5922F44405E09824C7385A13D91A0,圧助かる,Merci pour la pression.
+/F0679C554A404D7A7F54158722691FD2,先輩キツイっす‥,"Senpai, vous êtes dur…"
+/D945EB7A4E4ABBD15C2E2EAB0D845C7B,ね、簡単でしょ？,"Tu vois, c’est simple non ?"
+/CD775E0945E3FC4F87A2089A0FD2E988,お前、案外いい奴だな,"Finalement, t’es un type bien."
+/8DCAA34E4CC317CE4680699356CA2AE1,その心笑ってるね,"Ton cœur, il rigole là."
+/FFDFC73846B1E0F1B19D629E9B6AB04C,ウソだと言ってよ,Dis-moi que c’est faux !
+/638B24E446AC106D833E00AC389E97DE,超エキサイティング,Super excitant !
+/5961DA584B477851A9547685B3C43030,それは草,MDR (ça me fait marrer).
+/35C3E6BF41B64BC6983BB6AADEAD6D79,ナウい,"Tendance (années 80 : ""so cool"")."
+/10E9E61D49DCF0BEE0939399D632D320,気合い入れていきます！,Je vais y aller à fond !
+/0385AD9B4CDFC411D755128A9199C160,やったぁ！,Yes ! / J’ai réussi !
+/A213D53E4C7ECA0262B4A89B93041F62,わたしです,C’est moi.
+/6ADC966549B7FA25FA18DFBBED78BA3B,もう無理なんだけど詰んだ詰んだ,"C’est fini, je suis foutu, bloqué bloqué…"
+/94ACB9AA47822CDCE5CD56ABB05E4DBB,ヤサイマシマシカラメアブラオオメニンニク,"Plus de légumes, sauce, gras, ail !"
+/71152CB341A44E7E7B03D7B0A4656A2D,カタメコイメオオメ,"Nouilles fermes, soupe forte, gras en plus."
+/AE9E05E847D2558CD0FBBA9F2EFBD892,バリカタで,Extra ferme ! (pour les ramen)
+/32C6FA1F4E9F68BCCDDE60AB84F12E4E,狂気を感じる,Je ressens de la folie.
+/896B098A438ED4B0211BCAB779A483EE,このビックウェーブ乗るしかない,Faut surfer sur cette big wave !
+/574DA54048D91A023101378357CD29B0,楽しいならOKです！,"Tant que c’est fun, c’est OK !"
+/9EBD360A4AA53FBB3ED2ECA7B8CB4454,自己防衛だよね,"C’est de l’autodéfense, hein."
+/A8D12BAA44C01840E16A85A9FB6CC2EA,不可能を可能に,Rendre l’impossible possible.
+/B21C55744F196EAA2BFBD896CC5B08B9,謀ったな,Tu m’as piégé !
+/712BD7FA4F3B4302C5D92C94E2347895,修正してやる！,Je vais corriger ça !
+/ED7F190A453F5DA0E322BEB695CFAE2A,会話デッキ忘れた‥,J’ai oublié mon deck de répliques…
+/0C480F7C4BC37EF17C7DB5BD27EF450D,世知辛いなぁ,"Dur, dur la vie…"
+/B4642CA34C8E6386785013ACC7A9DABC,フリー素材にしてやろうか,Je vais te transformer en mème libre de droits.
+/FBA4DDA14BBADD053B8122A7B47F4A5D,知ってた,Je le savais.
+/B3BBE9AD4B8CC45DE56A14B28DDD31FE,いっくぽーん,Ikkupooon.
+/B9A5F41F4F5566314F2977BE686AAD8A,がんばりまーす！,Je vais faire de mon mieux !
+/9E363388435B6C8ECBB2F7842CA1B779,シナジー感じていけ,Ressens la synergie !
+/A24E100B4AD0C508C615B7B1B948D1BB,クセになるぜ！,Ça devient addictif !
+/2708A05F426719F56460C293CA1EA7EB,刺激はひかえめで頼むっ,Vas-y mollo sur les sensations !
+/EA0A45864C65ED1F77BE6C94AFFA1F5B,大丈夫？ライフガード飲む？,Ça va ? Tu veux un Lifeguard ?
+/28EA73AE479AC839AB382198106C2853,超生命体飲料しか勝たん！,Seule la boisson de vie ultime gagne !
+/E4C127FC4B9362E25DAD949D0209A2CB,やたら目立つ迷彩柄だな‥,Ton camouflage tape à l’œil…
+/86AE8172478DD3BCE401169D4CAAF7C7,おじさんがやたら絡んでくる‥,Ce vieux insiste trop…
+/EDCD4D02406B7665B9CF0E9750FBE4C1,＃ライフガード最高だからDACの公式飲料になって,"#Lifeguard est trop bon, faites-en la boisson officielle de DAC"
+/44CC584A4AFEBF68BD303ABFCD215A00,絶妙に不思議な味‥！,Un goût étrangement subtil… !
+/9371E5F641614D7020750986BB7E2221,少女祈祷中,Jeune fille en prière.
+/D40A90404D885CA656FA0FA73230A9C1,また、よからぬことを考えてるのね,"Encore en train de comploter des bêtises, hein ?"
+/77DC71C0490D1FBDB74E159A521BA042,怪しい妖怪発見,Monstre suspect repéré.
+/7FFB0BFF4B07D469A9A903B8D7B39031,素敵なお賽銭箱はそこよ,La belle boîte à offrandes est par là.
+/ACB3686644BA023BD3E79E9F1CF3DD69,面倒な種族ね,Quelle race embêtante…
+/A589B8764DBC94FACB1C46A03C8D3FDA,動くと撃つ！間違えた。撃つと動くだ。,"Si ça bouge je tire ! Oups, si je tire ça bouge."
+/760E6F6741179D114AB8D09694D7B521,弾幕はパワーだよ,Le danmaku (rideau de balles) c’est la puissance.
+/472DDB834683ADAEAA3BA4908F7A0578,あー？,Hein ?
+/84CE54EE4072C95D7F6E26A8F368DE7F,調子がそこそこだぜ,"Je suis en forme, à peu près."
+/2388ABD54E96EC56EF0FDABD428580D8,あやややや,Ayayayaya.
+/0725024B43F54A834E76DAA6389C983C,手加減してあげるから本気でかかってきなさい,"Je vais y aller mollo, alors attaque-moi sérieusement."
+/5B717D75454282395D465FB7C501AFCC,号外～、号外だよ～,"Édition spéciale, édition spéciale !"
+/AFFFCBE3486E0247B25CE6A8C6293D72,さ、記事にするわよー,"Bon, je vais en faire un article."
+/BAA39C304584F14FB20E51B558389DD6,ノープロブレム,Pas de problème.
+/20194CD34C9A06EF5C1C9188BED0F7FD,強く願うことは疑問形にしてはいけない,Un souhait fort ne doit pas être formulé en question.
+/8B5C619D42B5FDCF856322B384FA5DD2,ボクがミスをしなければチャンスはあります,"Si je ne fais pas d’erreur, j’ai une chance."
+/2A2EEE234E5586F25E362C9334035258,オレのおごりだぞ,C’est moi qui régale.
+/910AC478408FD86C00412798660D9C03,ちょっとまずいことになってきた・・,Ça tourne mal…
+/1EB7B98945724730731D22BDD9FC22B3,負ける理由はひとつもない・・！！,Je n’ai aucune raison de perdre !!
+/1FCF63FF42A9CB621A9EFAB256100244,そのクルマを駆る資格はあるのか・・,As-tu le droit de conduire cette voiture… ?
+/BBC9C84F43D957EB5DFBBFA261365278,先に行くぜ・・,Je passe devant…
+/3B0C38B04750E8AE317727A0D7C2434D,オレは頂点しか見ていねえ！！,Je ne vise que le sommet !!
+/A63E071843C4BD090376B1A868793CEF,のるかそるか・・,Ça passe ou ça casse…
+/6F0A7CCF41882F58418622B9FC1F492C,一世一代の大誤算だぜ！！,L’erreur monumentale de ma vie !!
+/AF3B1D32432424329C3E8F95BE8DBBA6,ひっぱってあげるよ・・,Je vais te tirer vers l’avant…
+/546BA1A5403A8C1EA547CB996EDB149D,霧の中でオレは蜃気楼でも見たのか！？,"Dans ce brouillard, ai-je vu un mirage !?"
+/6F06CB324958CF79F9EFD6A131D71020,チャレンジする気持ちを無くしたらチャンスは来ない,"Sans l’envie de relever un défi, la chance ne vient pas."
+/BD8C7762487056A7F655C08294B65144,キミはドックファイトの天才なのか・・！！,Serais-tu un génie du dogfight… !?
+/D96CA270452A51E8806E1DA6D87F8D87,どこからでも・・来るなら来い！！,D’où que tu viennes… viens donc !!
+/4518282544477A6CE6D64C8F24D8528C,さらば、死神（デスエリア）,"Adieu, Shinigami (Zone de la mort)."
+/6D28D4794B2C269EB1A95D8C2A2FB2BB,じゃかましーわ,"Tu fais chier, sérieux !"
+/0E6D116E446768F04E06D1955D66348C,どこでも速いってことです,Ça veut dire que je suis rapide partout.
+/78E9534143CFA853578D32A253085D8B,カスカスのボロクズだよォ,C’est un tas de ferraille pourri !
+/39F0E662421FB519EFFBCE81860CA536,帰ればいいぢゃんついて来ないでぇ,"Rentrez chez vous, ne me suivez pas !!"
+/1A990D4245CE2A10E3636F83CB476ACC,時間を止めるほどかっこいい・・！！,Tellement stylé qu’on arrête le temps !!
+/13C80DE3426AE074233C07B7AF7C7557,オーバー！！,Over !!
+/42C682F24E9E1A92E7D0C780AC28FA73,イメージくるいますよねー,"Ça casse l’image, pas vrai ?"
+/76D56A044046B2D93F035BB04D759F12,なんか、前にもこんな展開あったよーな‥,J’ai l’impression d’avoir déjà vu ça…
+/A8202BFE438694B7822186887CA02131,流れるようにスムーズだ‥すいこまれそうだぜ‥,C’est fluide comme un courant… on s’y laisse aspirer…
+/B6179539429A4108FE43D0BD2F4D7AB0,かろうじてついて行けてるのが奇跡みたいだ‥,Le fait que je tienne le rythme est presque un miracle…
+/7817BC624DE1A7F83BA4A88264B47D48,どこまでもこのまま走りつづけていたい気分‼,J’ai envie de continuer à rouler ainsi pour toujours !!
+/A52D8816414C2A3114138590344DF11D,いやだ‥抜かないで‥‼,Non… ne me dépasse pas !!
+/67AF12844DB2357D207F3BB5F52207B0,ちーす,Yo ! Salut !
+/915B7251401B303B53CE7AA314357A1F,こっちだって仲間内の体面ってもんがあるんだ‼,Nous aussi on a notre réputation à défendre !!
+/05833EAC44E50FEE5B8BC29CFE6B9E86,集中力が切れればミスが出る‥‼ その時が勝負‼,"Quand la concentration lâche, l’erreur arrive… c’est là que tout se joue !!"
+/92DB3A804D93DF8DEF56ECBCC8F996F3,しまっ‥‼,Mince !!
+/DAE8CAF74DECFD53BAFD82BAD88889ED,そんなクルマで大丈夫？,"Avec cette caisse, tu crois que ça va ?"
+/0BD07A02472AF321C62EC4AE5DC2B35A,大丈夫だ、問題ない,"Aucun souci, pas de problème."
+/B3DD75544428C51A8E0416810CDD84AA,走り屋っていつもそうですね,Les pilotes de rue sont toujours comme ça.
+/C7E96E524FC10D71BE944191F276AA7C,やる気ないなった,J’ai perdu la motivation.
+/7A2F88C441E4A6B4BDB75AB12D062532,やる気を分けてくれ！,Donne-moi un peu de motivation !
+/8290D51C4D3816841698009D6520050C,狭いコース嫌だぁ,J’aime pas les circuits étroits.
+/D9E648E44F8D9CEC24F9CEB653D4F5C5,広いコース嫌だぁ,J’aime pas les circuits larges.
+/06FD27384E99788DD5D85C93AC0C95FD,推しは推せるときに推せ,Soutiens ton favori quand tu le peux !
+/03667C7542317FC56B5A298686369243,あなたの感想ですよね？,"C’est juste ton avis, non ?"
+/6EF442664ECE4121D95BBBAEE6BA2AA5,やめてもらっていいですか,"Tu pourrais arrêter, s’il te plaît ?"
+/52CC18A74B563FC6D84DFEA2EBA9DD1F,ブロックに自信あり！,Confiant en mon blocage !
+/8C2CE81446688C806C90029D130915FF,逃げ切りに自信あり！,Confiant en ma fuite !
+/23F3598A44641D856EF50BB61529E007,追い抜きに自信あり！,Confiant en mon dépassement !
+/6E49934743C2DBBDC58EA385BE9B60E0,よく分からないけど自信あり！,"Je sais pas trop, mais je suis confiant !"
+/7380F5534ED8FD9ECDFCE1AB5FCC05E0,勝たせてもらってもいいです？,Ça te dérange si je gagne ?
+/867027B942BE4F112882A0B0FBD10CC8,諦めるのはeasy,"Abandonner, c’est easy."
+/6F75C9DF4F55BD2A4ACB08A403B9F672,そんなペースで逃げ切れるとお思いで？,Tu crois pouvoir t’enfuir à ce rythme ?
+/EBF088E04D0FA125212E7D9D17B59461,そんなブロックで守れるとお思いで？,Tu crois que tu peux défendre comme ça ?
+/60EC921E4EDA61135496A6ADDE7BF4DF,気分も湿気てきちゃった‥,Même l’ambiance devient humide…
+/834EDF5041322946EAD18AAD0E062C17,万策尽きたー,Toutes les options sont épuisées…
+/D8E139D24AB9D76868E4878C058D5129,当然の結果です,C’est un résultat évident.
+/A05C205A4AA22068C46613B30979E61B,こども扱いしないで！,Ne me traite pas comme un enfant !
+/63191B1248ABE438D25AD1A9314F964A,花粉で目が‥,J’ai les yeux qui piquent à cause du pollen…
+/6287C3694468FD918629A28F4CD98E96,花より頭文字DAC,"Plutôt qu’admirer les fleurs, je choisis Initial D AC."
+/CCCF4C5C4E9501F45DD291A4C7C2F3F5,君、静かにしたまえ,"Toi, calme-toi un peu."
+/D9C4134B4FE4A2EBBFEA888494A91C20,２時間前に出直してきな,Reviens deux heures plus tôt.
+/F18B3A6848CA89CCF29A4FB2B651B530,私のナイフから逃げられると思って？,Tu crois pouvoir échapper à mon couteau ?
+/EF93FD674C702036A9DAD8AAD7FD5695,あなたが黒幕ね,"C’est toi le cerveau, hein ?"
+/063453A34ABE687F2209E8866A687BB1,あなたみたいな人も珍しいわね,"Des gens comme toi, c’est rare."
+/0B66DA7B4943FA50E32AB29CD2E4F891,ここは、私の城よ？,"Ici, c’est mon château."
+/0A2EC33F46B0688FE5D83ABAACBDCA1A,楽しい夜になりそうね,La nuit promet d’être amusante.
+/CD14B0034ABCD5E4D7A47DB12382383F,で、何しに来たの？,"Alors, qu’est-ce que tu viens faire ?"
+/1B272B85416964D69A6F7EB4C891D24D,人間って楽しいわね,Les humains sont amusants.
+/78A68E69442A916A872BA3BD078CD5CA,おまたせ,Désolé de t’avoir fait attendre.
+/B3527CC1429F93B616837AB244DA43CE,・・ここは私の家よ？,"… Ici, c’est ma maison."
+/944CE4AD4AAB9099AD3B8AA00DC183F8,４９５年間一回も、お外に出てないのよ,Ça fait 495 ans que je n’ai pas mis le nez dehors.
+/53B50D5B439F50D1B1E6208C8C2983DE,あなたが、コンティニュー出来ないのさ！,"Toi, tu n’as pas droit au continue !"
+/62DAFED848C8695861AC32B9FF3BB7BB,サーキット走ったことある？,T’as déjà roulé sur un circuit ?
+/316AEA474011F8C1E05C2A9D9A1C2B0A,超‥絶‥ウルトラスーパーレイトブレーキン‥,Ultra… super… late braking ultime…
+/713D51634A3B2581B77D10B4A492E2BA,わかんないよね 男なんて,"Les mecs, on n’y comprend rien, hein."
+/A6736BB549F6354C1069ABB8C692AB9D,メガトン級のみじめさだぜー,Une misère de niveau mégaton…
+/99E97E754CBC1D11D450CAB7A004555D,ひょうー びっくりしたなァー,Fiou ! Ça m’a surpris !
+/39B1E3144056630A2522ABBD91602812,言ってねえぞ オレはそんなこたァ・・,"J’ai jamais dit ça, moi…"
+/B79070FC457A7E461C46AB923359A36F,ここだけの話なんだけどな・・,C’est juste entre nous…
+/5B08D25E4CE37BC059B9949D249CA5CC,おまえヤバイことに なっちまってるぜ,Tu t’es mis dans un sale pétrin.
+/1D039C3747BDABE92D63B2893A9679DA,遠くから見てるだけでもダメなの？,Même juste te regarder de loin c’est interdit ?
+/E9E8B0414026B3B9CBD28A86ECD9AD3D,二度と恋なんてできる気がしない・・,J’ai l’impression que je ne pourrai plus jamais aimer…
+/0C3EC9C440B0372A0AF08EBAE0FBF307,てやんでい！こちとら走り屋でぃ！,Hé ! Je suis un street racer moi !
+/EFF4F96E430206B8048AC193C3A1FA5E,左がアクセルらしいで　しらんけど,Il paraît que la pédale de gauche c’est l’accélérateur… enfin je crois.
+/9AD3EEBE4A9D5F3B22992F8C5612917D,なっから速そうなクルマ～,"Ça a l’air super rapide, ta caisse !"
+/A10EF0274D6279E04BAA1A96E95545BD,これが本場の名古屋走りだがや,Ça c’est le vrai style de conduite de Nagoya !
+/DAA37C474FAE895539735686B5835B1A,勝てるとおもっとーと？,Tu crois que tu vas gagner ?
+/3491D5D94BAAAA5A8247A0A43AC51728,走り屋フェス開催！,"Festival des street racers, c’est parti !"
+/BF7B2FAB44D24CDE5FBC308B7743A92A,え？,Hein ?
+/37C0C5854936DA6C8193B98165865908,▷たたかう にげる,▷ Combattre   Fuir.
+/BB6AA4804332B293A0E37287D8E0F2F5,それはちょっと許してくれませんよ,"Ça, je peux pas vous le pardonner."
+/A5FAC99B44FB9DF827CA78A1908D1D9C,えー！何すか？？,Hein ? C’est quoi ça ??
+/2EFC9DF942AF2797809C61B3E8B51F66,許せないと思いますコレ！,"Ça, c’est impardonnable !"
+/4F16EFE140258DEFA74732AD0AC75478,いいクルマ乗ってんじゃん ハチロクだろ？,"Belle bagnole, c’est une Hachiroku non ?"
+/C5A5E26C43311E021E030B97E7C9F800,ハチロクです,"Oui, c’est une Hachiroku."
+/E8F1424B4AD6B1A25438E5BCEF8C4B06,"ア""ア""ア""ア""ア""ア""",Aaaaarghhh !
+/6A63295C4D77CAB847936A95A88C191E,呪文オーダー,Commande magique.
+/8E7ED90845C6C0EF1624B0A23AF2558C,笑,lol
+/0E44CCAD44A8F5DB809FFCAC4F583ED7,藁,lol
+/74F5826642835C06446434B17C806793,草,MDR
+/6E0E717E463CD0D1AC35CDB9759D2185,w,lol
+/9B71A91E40C708F0971848A61C414AF6,ブレーキ踏んでみて？,Essaie d’appuyer sur le frein ?
+/7A27E7E14E2F8B60F3690E8F1F348583,くぁｗせｄｒｆｔｇｙふじこｌｐ；＠：「」,adgfsgsslkhsuhsmhgfj
+/A4533929434E9BE0D82D73BB82CF65ED,うわなにをする,"Hé, qu’est-ce que tu fais !?"
+/1B6BFAB94487226CE6A92A97957AB547,秋名湖はワイの庭,Le lac Akina est mon terrain de jeu.
+/A152AEDF4469D32A1F9219AC599718AA,碓氷はワイの庭,Usui est mon terrain de jeu.
+/C391184D44EC888947489EAFB65D0E12,妙義はワイの庭,Myogi est mon terrain de jeu.
+/F5A1AB064AAAE734931FBEB1BBEF9FED,赤城はワイの庭,Akagi est mon terrain de jeu.
+/9059A43F48A0E4869A84CEBAA23163A0,秋名はワイの庭,Akina est mon terrain de jeu.
+/176C934541F0A7020735E994BD40FF38,いろは坂はワイの庭,Irohazaka est mon terrain de jeu.
+/0DEC2E674C97D380B74821A7F3CEE8DA,筑波はワイの庭,Tsukuba est mon terrain de jeu.
+/D63A104F4BDCFC26F205E9BF61DEED63,もみじラインはワイの庭,Momiji Line est mon terrain de jeu.
+/30D9A7D040FC17DC0DD6449991E25C7F,八方ヶ原はワイの庭,Hachigahara est mon terrain de jeu.
+/99A05398441813A30A0AC3B6F11104F7,定峰はワイの庭,Sadamine est mon terrain de jeu.
+/1383AE3240998F774E0ED9A8D849C25A,土坂はワイの庭,Dosaka est mon terrain de jeu.
+/882D416B4B12DC9D3CDF84904309DA61,秋名(雪)はワイの庭,Akina (neige) est mon terrain de jeu.
+/289FD3434C9D81B99A0D359451DD19B2,小田原はワイの庭,Odawara est mon terrain de jeu.
+/EC6319894C8C65D6DB10A19DA28703C3,箱根はワイの庭,Hakone est mon terrain de jeu.
+/A11D697545517C88B0DFA6A24FA92AC5,長尾はワイの庭,Nagao est mon terrain de jeu.
+/99B09399494421C276CA2F968116C359,七曲りはワイの庭,Nanamagari est mon terrain de jeu.
+/8AB16BB146C9B9FB3CE214ADEBBE7541,椿ラインはワイの庭,Tsubaki Line est mon terrain de jeu.
+/DDB1C20C41505EC269B7C8A417212735,イエスともノーとも 答えないことにするよ・・,Je ne répondrai ni oui ni non…
+/6E92B50E4F190DFBEF1CBB95C1C805F8,死ぬほどかっこいいぜ本モノは・・,"En vrai, c’est mortellement stylé…"
+/5A1474944F5B40D8DDF45A8EB44A2F79,何やってんだ ケンタの奴・・,"Mais qu’est-ce qu’il fout, ce Kenta…"
+/22704E7240B92D5D610002827EA8E5C9,サンオイルぬって 日焼けしてるよォ,Il s’est enduit d’huile solaire et bronze tranquillou.
+/BE31732449F564EA303BC9B7A450AD55,礼儀正しいいい若者達じゃないか,Mais ce sont de jeunes gens bien polis !
+/BE4984C146E8C8C741EE7083B90475A7,久しぶりに‥楽しい夜になりそうだ,Ça faisait longtemps… cette nuit s’annonce fun.
+/8A7854CB4013A322B36A26BA9F302D8F,太くみじかくがオレのモットーなんだ,"Mon credo : vivre vite, mourir jeune."
+/F4A452AE4E453A64CE1A788127BEE7FB,中年のテクニックを 見せつけてやる‥!!,Je vais vous montrer la technique d’un quadragénaire !!
+/5D1EC55242F96CB0A34F33BD52415303,大人はもう寝る時間よ,Les adultes devraient déjà être couchés.
+/110394E44FBE98F24222B9B964709C36,今まで奪われてた分は取り戻すまでさ！,Je vais récupérer tout ce qu’on m’a pris jusque-là !
+/17006969476DB7C3714534BAF3D2260E,蔓延る効率厨,Ces obsédés de l’optimisation…
+/4E9FC1BE449D342C464BBD866EEBEDA1,初音ミク推しです！,Je suis fan de Hatsune Miku !
+/CD2DA2354BBB152D491FE4A5C45C823B,戸惑いも悲しみもこの声に乗せて,Je mets dans cette voix ma confusion et ma tristesse.
+/815A3360401FAFCD8214FF9B9DCF3821,黒板のこの漢字が読めますか,Tu peux lire ce kanji au tableau ?
+/F2FE23A9438F045A80008C8FB23357C8,どんなことでも始まりは些細なことでしょう？,"Toute chose commence par un détail, non ?"
+/032F259849A49811DA07629634554E89,鏡音リン＆鏡音レン推しです！,Je suis fan de Rin & Len Kagamine !
+/A56E0A6E48942B423FA7048CE196D641,ダメダメよ☆,Non non non ☆
+/AE15D2FC478B7E33590B6E8AE638EB25,くるくるくるくるり,Tourne tourne tourne tourne…
+/B6AC7776478D76DF947DE799BEA3338F,キミの代役は他の誰にもできはしないから,Personne ne pourra jamais te remplacer.
+/37ED9AF249A7F84F71B55A82A00D3B5A,巡音ルカ推しです！,Je suis fan de Megurine Luka !
+/BBFB29F941F5D4B2D2048A88C331D1D4,残念、SAFEです,"Dommage, c’est SAFE."
+/C3EB7E1D480EFCAD99D1CA9577E389BE,完璧　パーフェクト！,"Parfait, parfait !"
+/9CCCAACE4D9E6C9D8DE1FAB4202F5C9C,よろしくね　マスター！,"Enchantée, Master !"
+/24CB44C84599C893BA088FA13E92FE41,ねっ、簡単でしょ～,"Tu vois, c’est facile~"
+/0504C70144D0B8978EC1DB8F439DC862,FULL COMBO,Full Combo
+/6E37606A4978BB0CC609749D6C38F24A,FULL CHAIN,Full Chain
+/1ADBEF764FD38B2A86D3ECB28F6E1D20,ALL JUSTICE,All Justice
+/A868E0B04A0E6869D2C2A48EB6980972,"SCORE 1,010,000","Score : 1,010,000"
+/DAB59320470561A7A50FDE8E7F5D6714,RATING 16.00,Note : 16.00
+/BF881F1F496F581C5E997CAE4817D7D1,CHUNITHMはじめました。,Je me suis mis à CHUNITHM.
+/6F88BB0B4D1881E8F6250DA89C310C59,チュウニズムから逃げるな,Ne fuis pas CHUNITHM !
+/44C1DBCD4BB06304E03787A6C93D3234,チュウニズムやってくるわ,Je vais jouer à CHUNITHM.
+/D848E1DE46CBE026C40ABA85E28812B2,俺は常に君たちの上にいるんで,Je suis toujours au-dessus de vous.
+/BAC6692E4CF6491C436514A048C4D4AB,雨さえ降れば・・！！,Si seulement il pleuvait… !!
+/B5C533B2448D9C5B9774AB9EA31D4843,ターボ車だってちぎれるんだ！！,Même une turbo je peux la semer !!
+/A697BC704D2098180D9835969C7929B8,春はあげぽよ,"Au printemps, c’est le mood à fond !"
+/741B2F564DD48DFDB3D9B2A51F9D2F53,夏はよきよき,"En été, c’est trop bien."
+/3140C9C9461B7B95ACE62BA80478E63D,秋はばえばえ,"En automne, c’est stylé pour les photos."
+/E2E79C93445D8CCD058D169B18FB45EC,冬はつらたん,"En hiver, c’est trop dur…"
+/B06446D845E93BB56C9E54B97C026B5B,ご無沙汰しております。,Ça faisait longtemps.
+/1025D3374BBDA979080E90A0429C8833,ご機嫌麗しゅう,Ravie de vous voir en beauté.
+/6FE03A95417C2E0E33F46196E0371C08,お好みは？,Vos préférences ?
+/842EECC24B930ADBAD0E8AA6FC64E718,全マシで,Avec tout en extra !
+/C6748E9148B8059F2576E6B7B19DA681,ハイオク満タンで,"Plein de super, s’il vous plaît."
+/B5FC622040C144CC3F49E79BBDCB18EE,レギュラー満タンで,"Plein de sans-plomb, s’il vous plaît."
+/3C490B9449C555945657CD996823FD91,映え～,Trop instagrammable~
+/D898384B43A981467638C0B61D3F3134,はにゃ？,Hein ?
+/4F2F571B4DAE44E7A8A7FCB1878451B6,ぽえ～？,Poé~ ?
+/63E999084110B2E98BCF788825BB5D66,大丈夫そ？,Ça a l’air bon ?
+/E03CFA404AF702F38A3AEAB196E6C10C,勝たせてもろて,Merci pour la victoire.
+/1F580940499E248B1DE813B46D07DFD1,FFしか勝たん,Rien ne vaut la traction (FF).
+/35D8373C441AA8480C32128302954124,FRしか勝たん,Rien ne vaut la propulsion (FR).
+/807F33BC4C535F005083CA9DE132751C,MRしか勝たん,Rien ne vaut le moteur central (MR).
+/49BE668849F28C206207808B601648FD,4WDしか勝たん,Rien ne vaut la 4WD.
+/1A0E5C774CE1B89AD02E30A36201D7E2,RRしか勝たん,Rien ne vaut la RR.
+/3EF45F954EC26311BE6FECBBCA5C40D5,誤算だったな・・,C’était une erreur de calcul…
+/15B8076A49F825A7752088AEB9D09D14,どういう事だ・・,Qu’est-ce que ça veut dire… ?
+/EE170009456027ABBDE93AA263C062F1,たたかう ▷にげる,Combattre ▷ Fuir.
+/7C37F97B4B887A7AFC999FB49920F073,私は忙しいんだから！,"Je suis occupée, voyons !"
+/05D0B89B4B4BA00911DD46B70FC10CA6,悪巧みも程ほどにするのよ,"Tes mauvais plans, modère-les un peu."
+/F2245BB24BD65C66D41C6C90E34C9D71,おい何だよ,"Hé, c’est quoi ça ?"
+/340948194784338BB4AB2292C2CBD4BD,ま、いいさ　手加減してやるよ,"Bon, tant pis, je vais y aller mollo."
+/C3D0BCD742E36ACC588DD68BB619A6E1,ちょっと取材に来たのです,Je suis juste venu(e) interviewer.
+/7ACA65FF447B37427590BC8A73DD0F90,今は休暇兼取材中なのです,"Je suis en vacances, mais en reportage aussi."
+/869B5190409FE5FE8D1F6B910D84D851,公道最強決定戦2023 開幕！,"Tournoi du plus fort des routes 2023, ouverture !"
+/194D6F704A9FCD50A4F55A9DBCD4A03F,んだがらさ！！,Mais je te dis !!
+/BEF3EFCE4A66942A5E1ECC975D188C81,江戸より伝わる峠の走り とくとご覧あれ！,Admirez la conduite de col transmise depuis Edo !
+/5542D19B4D47B07DC28600A64C5D8F7F,いー勝負をすんべーや。,"Faisons une bonne course, hein ?"
+/88117E324B8DDCEAD691958C20749CC2,ここ、自信ありゃーす負けえせん！,"Ici, je suis sûr de moi, je perds pas !"
+/D8BCE4404AD822AEBD287A8BDB751CCE,わいの車 しゃべれんねん,"Ma voiture, elle parle !"
+/2E3FD1614EB549B2252DBC84FE0598C5,わしのクルマみてみい！ ぶちカッコええじゃろ？,"Regarde ma caisse ! Elle est trop classe, non ?"
+/8F014D6C406AD62129B03FB3EDFFF4CB,かかってきんしゃーい！,"Viens te battre, allez !"
+/7D61700C422C10D71DD743A54FB63EDF,半分は幽霊ではない！,Je ne suis pas à moitié fantôme !
+/01E9BF4A41C59B358021BBBB286DA742,心配した私が馬鹿でした。,J’étais bête de m’inquiéter.
+/E114539140BB95F5514015B2764B540A,理不尽なー。,Quelle injustice…
+/D78B5DBA4E7F39369D22FCA84393611A,斬れぬものなど、あんまり無い！,Il n’y a presque rien que je ne puisse trancher !
+/C1ADCC7B4185CEC4877F1F8C4E89940E,斬れぬものなど、あんまり無い！,Il n’y a presque rien que je ne puisse trancher !
+/42828BC34C210AA6E4B61C8EF6C45C96,どうかしてるわ。,Tu es fou.
+/F6E7882E4EFEB72977FA60802247B7F5,あらあらお客様？,"Oh oh, un client ?"
+/F2113AC043B50D85264BFAA5540A3EF4,最後の詰めが肝心なのよ。,C’est la dernière touche qui compte.
+/022AD64A49C079B161A92488B60D212B,花の下で眠るがいいわ、紅白の蝶！,"Dors sous les fleurs, papillon rouge et blanc !"
+/7F3246B74C4AFB4DF1A9DA8D3CE9B8D7,花の下で眠るがいいわ、紅白の蝶！,"Dors sous les fleurs, papillon rouge et blanc !"
+/F381748E47298F36DCF11598A2EED5D2,あの世に法など無いの。,"Dans l’au-delà, il n’y a pas de loi."
+/F8B2874E4D0C654EFFB1969D3E2C6B91,犯人はそこかしら？,Le coupable serait-il là ?
+/F314C5694262C8CCBD25B3AB0F5D38FA,あなたは気がついていない。,Tu ne t’en rends pas compte.
+/874B9AED4C50E9D1C6626CB7B4E9AF83,私の結界を見つける手段は無い！,Il n’y a aucun moyen de trouver ma barrière !
+/25E1275743EABEA39FBE709CA790C83B,私の結界を見つける手段は無い！,Il n’y a aucun moyen de trouver ma barrière !
+/F9D1075148D42280083298A47F8780FE,対よろ～,Enchanté pour ce duel ~
+/7F4A294D48475DDE26D077996C8C9B5E,おてやわらかに・・,Vas-y doucement avec moi…
+/4D9317F64ABD625DF774E7830A30E0D3,オンラインバトルは・・,"Le combat en ligne, c’est…"
+/9D21E6764AD967D305B9C3A39B641BDE,店内バトルは・・,"Le combat en salle, c’est…"
+/D48460C047C529885FAF82B4EBD3C84E,修行です！,C’est de l’entraînement !
+/14A8F61C49A129F1F6BB3E94BA048319,努力です！,C’est de l’effort !
+/0F9A4E5A4AD854F136BBE89DED777D92,交流です！,C’est de l’échange !
+/670E9E0248824177057B00B7DB890908,ノリと勢いです！！,C’est que du fun et de l’énergie !!
+/4B29F03F4625FCA9440935B187D289F1,どっちかというと得意かな,Je dirais que je suis plutôt bon(ne).
+/45552B454BDA44F26A491DB1E0D7C7A1,どっちかというと苦手かな,Je dirais que je suis plutôt mauvais(e).
+/37B2DC8D42876A311BA2EC8907722D7F,営業しています！,Nous sommes ouverts !
+/660CBF664ABC0FB6186755970F45270B,閉場しています！,Nous sommes fermés !
+/E86473AD47B6AFB9C0F406AFF701F730,本日ポイント収支マイナス,Aujourd’hui : points négatifs.
+/AC44782D4324701B9E6158BECD4A1041,本日ポイント収支プラス,Aujourd’hui : points positifs.
+/D1815A594A45D277F51810865EDEEA31,お元気どすなぁ,Vous avez l’air en forme.
+/BCE895A44085031F00A318A984461F05,おきばりやす〜,Bon courage ~.
+/35180C60457464AE26A2E99BC71DF0FB,この1戦やったら帰る,"Après ce duel, je rentre."
+/3A98944E4F3C7D2F164403AF31FB8AA8,あと1戦だけ・・,Encore un duel seulement…
+/92F1E41E4EA06E8426AC21BF8C06639B,ただ熱いBattleをしてえのさ・・,Je veux juste une bataille enflammée…
+/790B0F604245E05BE35ED6A658155C91,正々堂々がオレのRule・・,"Ma règle, c’est le fair-play…"
+/E72F18A54CAFF603ABF521A12E513ADD,いつもかっこいいなー,T’es toujours stylé(e).
+/9E2D8D784340CE1DC526969B2F61BF96,絶対ちがうと思うよ,Je pense que tu te trompes totalement.
+/3780BE1A425130CEDAD82CBB250CB77A,こっちも行くぜエボォ!!,"Moi aussi j’y vais, avec mon Evo !!"
+/BD6F378C432E021983D5E38C5009B069,追いつかなきゃいけねぇんだよォ!!,Je dois absolument rattraper !!
+/A9B1E93941967DE3EE86E4B04F07C5F9,勝負しない人生なんて死んでるのと同じなんだ,"Une vie sans duel, c’est comme être mort."
+/D09A59534F025C4E92FBAF9C4D2DF4B2,センキュッ,Merci !
+/5B14B8AB4540E9B30573B4A08DD37789,さて みなさんおたちあい,"Approchez-vous, mesdames et messieurs !"
+/48161133418AB3E287FF7DB36D12FFDB,ぬぁにいーいっ,Quoooiii !!
+/2EB6EE3E4025E5409DD2CC87225961A7,ツボにはまると気もちいいクルマだなー,Cette caisse est agréable quand tu trouves le bon rythme.
+/59D19DD24009F6ABBB4AD9B1059B170C,しょーがねーなーガソリン満タンで返せよ,"Pas le choix, rends-la avec le plein d’essence !"
+DT_ChatStamp/664_スタンプ名,私だよ！（DX）,C’est moi ! (DX)
+DT_ChatStamp/665_スタンプ名,二度とやらんわこんなク〇ゲー（DX）,Je rejouerai plus jamais à ce foutu jeu (DX).
+DT_ChatStamp/666_スタンプ名,さてはアンチだなオメー（DX）,"Toi, t’es un hater hein (DX)."
+DT_ChatStamp/667_スタンプ名,ここは穏便に暴力で…（DX）,Résolvons ça calmement… par la violence (DX).
+DT_ChatStamp/668_スタンプ名,えいえいおこった？（DX）,"Hé hé, tu t’es fâché ? (DX)"
+DT_ChatStamp/669_スタンプ名,おこってないよ♡（DX）,Mais non voyons ♡ (DX)
+DT_ChatStamp/670_スタンプ名,私だよ！,C’est moi !
+DT_ChatStamp/671_スタンプ名,二度とやらんわこんなク〇ゲー,Je rejouerai plus jamais à ce foutu jeu.
+DT_ChatStamp/672_スタンプ名,さてはアンチだなオメー,"Toi, t’es un hater hein."
+DT_ChatStamp/673_スタンプ名,ここは穏便に暴力で…,Résolvons ça calmement… par la violence.
+DT_ChatStamp/674_スタンプ名,えいえいおこった？,"Hé hé, tu t’es fâché ?"
+DT_ChatStamp/675_スタンプ名,おこってないよ♡,Mais non voyons ♡
+DT_ChatStamp/676_スタンプ名,そうはならんやろ,Ça n’arrive pas comme ça.
+DT_ChatStamp/677_スタンプ名,なっとるやろがい!!,"Ben si, c’est arrivé !!"
+DT_ChatStamp/678_スタンプ名,もしもしポリスメン？,"Allô, la police ?"
+DT_ChatStamp/679_スタンプ名,エイサァァ～イハラマスコ～イ,Eisaaaaiharamasukoi !
+DT_ChatStamp/680_スタンプ名,お水のんだらおいしかった,"J’ai bu de l’eau, c’était bon."
+DT_ChatStamp/681_スタンプ名,異世界転生する,Je vais renaître dans un autre monde.
+DT_ChatStamp/682_スタンプ名,ねこかわいい,Le chat est mignon.
+DT_ChatStamp/683_スタンプ名,ラッキーアイテム,Objet porte-bonheur.
+DT_ChatStamp/684_スタンプ名,犬が逃げる,Le chien s’enfuit.
+DT_ChatStamp/685_スタンプ名,深爪する,Ongle trop coupé.
+DT_ChatStamp/686_スタンプ名,逮捕状,Mandat d’arrêt.
+DT_ChatStamp/687_スタンプ名,一回休み,Passe ton tour.
+DT_ChatStamp/688_スタンプ名,おたのみ申す,Je t’en supplie.
+DT_ChatStamp/689_スタンプ名,お詫びいたす,Je m’excuse.
+DT_ChatStamp/690_スタンプ名,いざ、尋常に・・,"Allons-y, à la loyale…"
+DT_ChatStamp/691_スタンプ名,車の傷は走り屋の恥,"Une éraflure sur la voiture, c’est la honte du street racer."
+DT_ChatStamp/692_スタンプ名,あつあげです！！,C’est de l’atsuage !!
+DT_ChatStamp/693_スタンプ名,こだわりです！！,C’est mon obsession !!
+DT_ChatStamp/694_スタンプ名,お気になさらず～,Ne t’en fais pas ~
+DT_ChatStamp/695_スタンプ名,なにしてんの～？,Qu’est-ce que tu fais ~ ?
+DT_ChatStamp/696_スタンプ名,あち～,Chaud !
+DT_ChatStamp/697_スタンプ名,激熱,Méga chaud !!
+DT_ChatStamp/698_スタンプ名,俺しか,Y’a que moi.
+DT_ChatStamp/699_スタンプ名,不幸,Malheur.
+DT_ChatStamp/700_スタンプ名,最強なんだから～,Parce que je suis le plus fort ~
+DT_ChatStamp/701_スタンプ名,最弱なんだから～,Parce que je suis le plus faible ~
+DT_ChatStamp/702_スタンプ名,ナンチャッテ！,"Je rigole ! / Nan, je déconne !"
+DT_ChatStamp/703_スタンプ名,僕の、ドラテクを見せてあげるネ,"Je vais te montrer mon talent de pilote, héhé."
+DT_ChatStamp/704_スタンプ名,もしかして、ここ、得意なのカナ！？,Peut-être que je suis bon ici !?
+DT_ChatStamp/705_スタンプ名,挨拶されたら、返事をすること,"Si on te dit bonjour, tu réponds."
+DT_ChatStamp/706_スタンプ名,椿上◎,Tsubaki (haut) ◎
+DT_ChatStamp/707_スタンプ名,誰かの失敗も五等分だからね,"L’échec de quelqu’un, on le divise en cinq parts."
+DT_ChatStamp/712_スタンプ名,頼りにしてるよ,Je compte sur toi.
+DT_ChatStamp/716_スタンプ名,私の気持ちはずっと変わらないから,Mes sentiments ne changeront jamais.
+DT_ChatStamp/721_スタンプ名,やっぱ恋は攻めてこそよね,"L’amour, c’est fait pour attaquer, pas pour attendre."
+DT_ChatStamp/726_スタンプ名,責任取ってよね,Assume tes responsabilités !
+DT_ChatStamp/730_スタンプ名,やっぱ有罪 切腹,"Coupable, seppuku obligatoire."
+DT_ChatStamp/733_スタンプ名,全てが報われる気がします,J’ai l’impression que tout va être récompensé.
+DT_ChatStamp/737_スタンプ名,欲しいものはもう貰いました,J’ai déjà eu ce que je voulais.
+DT_ChatStamp/743_スタンプ名,もぐもぐ,Miam miam.
+DT_ChatStamp/744_スタンプ名,私たち全員で五等分ですから,"Nous, on se divise toujours en cinq parts."
+/CECE1E8C445B734B71430FB3E53781AA,その申しこみは 受けない方がいいぜ,Vaut mieux pas accepter cette proposition.
+/684B9E5D47534344617005A671E364E0,プロが出てくるなんて 理不尽だぜ・・,"Qu’un pro débarque, c’est pas juste…"
+/7A9962C54FAE83CF15501496914EFD55,追いかけさせて もらうぜ！！,Laisse-moi te pourchasser !!
+/24BA8BC94D8E1E7934E62CA1877454FA,ガキになりきれて ないんじゃねーのか・・,T’arrives même pas à jouer les gamins jusqu’au bout…
+/BC8FDC8A490102EB615559AEDC361691,オレから逃げられたら たいしたものだ,"Si tu arrives à m’échapper, chapeau."
+/C7D4285344F5BB4D1E4EE8AE8979EE6B,オレの負けだ・・,J’ai perdu…
+/C9A879B44DAD53CE17D4F6AC97EBB32E,おまえは おまえらしくていいさ・・,"Toi, reste comme tu es, c’est bien."
+/B369F4CB4FCBC63A0EC7389886C3FC71,そう目くじらたてて さわぎなさんな,Te fâche pas et fais pas tout un plat.
+/CC4D8A45427DC6CFD9238EBF5637CF50,ず,Zzz… / ronflement
+/8C0F7336493F7AE2859C918329B503FD,あっちの世界では 日常茶飯事だぜ！！,"Dans l’autre monde, c’est la routine !!"
