@@ -7,7 +7,7 @@ Chaque version du jeu a son propre dossier et son propre fichier `.pak`. Un pak 
 | Version | État | Dossier | Téléchargement |
 |---|---|---|---|
 | 1.50 | Disponible | [`1.50/`](1.50/) | [Releases](../../releases) |
-| 1.70 | En cours | — | — |
+| 1.70 | En cours | [`1.70/`](1.70/) | — |
 | 2.xx – 3.21 | Prévu | — | — |
 
 ![Écran de choix de la carte](1.50/captures/choix-carte.png)
