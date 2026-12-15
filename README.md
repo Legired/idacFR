@@ -1,0 +1,21 @@
+# idacFR : traduction française d'Initial D THE ARCADE
+
+Traduction française non officielle d'**Initial D THE ARCADE**, faite par des fans : menus, textes, images d'interface et BD du mode Histoire.
+
+Chaque version du jeu a son propre dossier et son propre fichier `.pak`. Un pak ne marche qu'avec la version pour laquelle il a été construit.
+
+| Version | État | Dossier | Téléchargement |
+|---|---|---|---|
+| 1.50 | Disponible | [`1.50/`](1.50/) | [Releases](../../releases) |
+| 1.70 | En cours | — | — |
+| 2.xx – 3.21 | Prévu | — | — |
+
+![Écran de choix de la carte](1.50/captures/choix-carte.png)
+
+## Installation (résumé)
+
+1. Télécharge le pak de ta version dans les [Releases](../../releases).
+2. Copie-le dans `WindowsNoEditor\GameProject\Content\Paks\` sous le nom `GameProject-WindowsNoEditor_99_P.pak`.
+3. Lance le jeu.
+
+Pour désinstaller, supprime ce fichier. Les détails sont dans le README de chaque version.
