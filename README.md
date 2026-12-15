@@ -1,4 +1,4 @@
-# idacFR : traduction française d'Initial D THE ARCADE
+﻿# idacFR : traduction française d'Initial D THE ARCADE
 
 Traduction française non officielle d'**Initial D THE ARCADE**, faite par des fans : menus, textes, images d'interface et BD du mode Histoire.
 
@@ -7,7 +7,8 @@ Chaque version du jeu a son propre dossier et son propre fichier `.pak`. Un pak 
 | Version | État | Dossier | Téléchargement |
 |---|---|---|---|
 | 1.50 | Disponible | [`1.50/`](1.50/) | [Releases](../../releases) |
-| 1.70 | En cours | [`1.70/`](1.70/) | — |
+| 1.70 | Disponible | [`1.70/`](1.70/) | [Releases](../../releases) |
+| 2.10 | En cours | — | — |
 | 2.xx – 3.21 | Prévu | — | — |
 
 ![Écran de choix de la carte](1.50/captures/choix-carte.png)
