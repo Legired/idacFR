@@ -1,15 +1,15 @@
 # Initial D THE ARCADE 2.71 : traduction française
 
-Fichier : `IDAC-FR-2.71_99_P.pak` (environ 836 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-2.71_99_P.pak` (environ 856 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `efd742abc1745af55aba5c576f11f8b7b2ea2d272ee109ed2c16d5003ac165f4`
+SHA-256 : `d67ce44b30fa3085bf58586215eb730985e77ae15256826590aaa531fc87a895`
 
 > **Pas encore testé en jeu.** Le pak a été construit et vérifié fichier par fichier, mais personne ne l'a encore lancé sur une 2.71. Si tu le testes, dis-nous ce que ça donne.
 
 ## Ce qui est traduit
 
 - **Textes du jeu** : tout ce qui existait jusqu'en 2.31 est repris. Les nouveautés de la 2.71 sont traduites : saison 4, duel en ligne, histoire MF Ghost, chapitre 13 « L'expert » (Project D), collabs Pop Team Epic et Quintuplées, ligues d'équipe, tracés Manazuru et Tsubaki Line, présentations d'épisodes, répliques des partenaires, descriptions de tuning.
-- **Images d'interface** : 2 083 images refaites dans le style d'origine. Aux images de la 2.31 s'ajoutent celles de la 2.71 : affiches de la saison 4 et du duel en ligne, astuces carte Aime, tampons (MF Ghost, Pop Team Epic, Quintuplées, Nouvel An 2025), ligues d'équipe, récompenses, noms chromés, porte-clés, astuces de tracé.
+- **Images d'interface** : 2 141 images refaites dans le style d'origine. Aux images de la 2.31 s'ajoutent celles de la 2.71 : affiches de la saison 4 et du duel en ligne, astuces carte Aime, tampons (MF Ghost, Pop Team Epic, Quintuplées, Nouvel An 2025), ligues d'équipe, récompenses, noms chromés, porte-clés, astuces de tracé, et l'extension MF Ghost (répliques, menus, affiches : 58 images ajoutées le 16/12, absentes du premier pak).
 - **BD du mode Histoire** : 1 340 pages, dont les 79 nouvelles pages de la 2.71 (chapitre 13).
 - **Couleurs des voitures** : 9 879 noms, dont les nouvelles couleurs de la 2.71.
 
