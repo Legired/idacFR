@@ -12,8 +12,8 @@ Chaque version du jeu a son propre dossier et son propre fichier `.pak`. Un pak 
 | 2.31 | Disponible (pas encore testé en jeu) | [`2.31/`](2.31/) | [Releases](../../releases) |
 | 2.71 | Disponible (pas encore testé en jeu) | [`2.71/`](2.71/) | [Releases](../../releases) |
 | 2.80 | Disponible (pas encore testé en jeu) | [`2.80/`](2.80/) | [Releases](../../releases) |
-| 3.00 | En cours | — | — |
-| 3.21 | Prévu | — | — |
+| 3.00 | Disponible (pas encore testé en jeu) | [`3.00/`](3.00/) | [Releases](../../releases) |
+| 3.21 | En cours | — | — |
 
 ![Écran de choix de la carte](1.50/captures/choix-carte.png)
 
