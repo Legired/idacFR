@@ -2,7 +2,9 @@
 
 Fichier : `IDAC-FR-2.31_99_P.pak` (environ 769 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `3676b634d89ea7b9d58d437f084a7c1c33dca39073c1ff6631e8ace45d6b8e0d`
+SHA-256 : `3ad5884c593159e30dafcd78acb010157470491ed8a4d47fc4bfc6678849a300`
+
+> **Mis à jour le 18/12 :** les bandeaux de saison de l'écran des records sont refaits dans un même style (« Saison 3 » était resté en japonais, et « Saison 1 » / « Saison 2 » n'étaient pas écrits pareil). Si tu as téléchargé la version précédente, remplace-la.
 
 > **Pas encore testé en jeu.** Le pak a été construit et vérifié fichier par fichier, mais personne ne l'a encore lancé sur une 2.31. Si tu le testes, dis-nous ce que ça donne.
 
