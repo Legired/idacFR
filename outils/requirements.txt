@@ -1,0 +1,4 @@
+numpy
+pillow>=12
+opencv-python
+scipy

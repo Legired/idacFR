@@ -1,0 +1,66 @@
+diff --git a/manga_translator/config.py b/manga_translator/config.py
+index 8b3cb46..bf6b68c 100644
+--- a/manga_translator/config.py
++++ b/manga_translator/config.py
+@@ -178,7 +178,7 @@ class RenderConfig(BaseModel):
+     """If renderer should be splitting up words using a hyphen character (-)"""
+     font_color: Optional[str] = None
+     """Overwrite the text fg/bg color detected by the OCR model. Use hex string without the "#" such as FFFFFF for a white foreground or FFFFFF:000000 to also have a black background around the text."""
+-    line_spacing: Optional[int] = None
++    line_spacing: Optional[float] = None
+     """Line spacing is font_size * this value. Default is 0.01 for horizontal text and 0.2 for vertical."""
+     font_size: Optional[int] = None
+     """Use fixed font size for rendering"""
+diff --git a/manga_translator/rendering/text_render_eng.py b/manga_translator/rendering/text_render_eng.py
+index 8ac0ba2..bc2dc40 100644
+--- a/manga_translator/rendering/text_render_eng.py
++++ b/manga_translator/rendering/text_render_eng.py
+@@ -93,6 +93,27 @@ def render_lines(
+     #     d.text((line.pos_x, line.pos_y), line.text, font=font, fill=font_color, stroke_width=font_size, stroke_fill=stroke_color)
+     # return c
+ 
++def _largeur_bulle(img, region):
++    """Largeur réelle de la bulle blanche à la hauteur du centre du texte (0 si inconnue)."""
++    try:
++        g = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY) if img.ndim == 3 else img
++        W = (g >= 200).astype(np.uint8)
++        x, y, w, h = [int(v) for v in region.xywh]
++        cx, cy = x + w // 2, y + h // 2
++        W[cy - h // 4: cy + h // 4 + 1, cx - w // 4: cx + w // 4 + 1] = 1
++        H, L = W.shape
++        if W[:, 0].any() or W[0].any():  # fond blanc : on ferme le bord pour ne pas confondre bulle et fond
++            pass
++        n, lab = cv2.connectedComponents(W)
++        l = lab[cy, cx]
++        if l == 0: return 0
++        ligne = np.where(lab[cy] == l)[0]
++        if (lab[0] == l).any() or (lab[-1] == l).any() or (lab[:, 0] == l).any() or (lab[:, -1] == l).any():
++            return 0  # reliée au bord de l'image : ce n'est pas une bulle fermée
++        return int(ligne.max() - ligne.min())
++    except Exception:
++        return 0
++
+ def seg_eng(text: str) -> List[str]:
+     """
+     Extracts every word from text parameter
+@@ -467,13 +488,19 @@ def render_textblock_list_eng(
+ 
+         # new region bbox
+         region_x, region_y, region_w, region_h = cv2.boundingRect(cv2.findNonZero(ballon_mask))
++        # mot le plus long plus large que la bulle : on réduit la police pour qu'il tienne
++        largeur = _largeur_bulle(original_img, region)
++        if largeur and base_length > 0.85 * largeur and font_size > 8:
++            f2 = max(font_size * 0.6, 8, font_size * 0.85 * largeur / base_length)
++            font_size, sw, line_height, delimiter_len, base_length, word_lengths = calculate_font_values(f2, words)
++            line_width = sum(word_lengths) + delimiter_len * (len(word_lengths) - 1)
+ 
+         base_length_word = words[max(enumerate(word_lengths), key = lambda x: x[1])[0]]
+         if len(base_length_word) == 0 :
+             continue
+         lines_needed = len(region.translation) / len(base_length_word)
+         lines_available = abs(xyxy[3] - xyxy[1]) // line_height + 1
+-        font_size_multiplier = max(min(region_w / (base_length + 2*sw), lines_available / lines_needed), downscale_constraint)
++        font_size_multiplier = max(min((min(region_w, 0.9 * largeur) if largeur else region_w) / (base_length + 2*sw), lines_available / lines_needed), downscale_constraint)
+         # print(region.translation, font_size, font_size_multiplier, int(font_size * font_size_multiplier))
+         if font_size_multiplier < 1:
+             font_size = int(font_size * font_size_multiplier)

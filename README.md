@@ -24,3 +24,7 @@ Chaque version du jeu a son propre dossier et son propre fichier `.pak`. Un pak 
 3. Lance le jeu.
 
 Pour désinstaller, supprime ce fichier. Les détails sont dans le README de chaque version.
+
+## Traduire dans une autre langue
+
+Nos outils sont dans [`outils/`](outils/), et le guide pas à pas dans [`TUTO.md`](TUTO.md). Tu peux t'en servir pour traduire le jeu en anglais ou dans une autre langue, à partir de ta propre copie.

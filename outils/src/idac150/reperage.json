@@ -1,0 +1,1 @@
+{"translator":{"translator":"original","target_lang":"FRA"},"detector":{"detector":"default","box_threshold":0.5,"text_threshold":0.4,"unclip_ratio":2.8},"ocr":{"ocr":"48px"},"inpainter":{"inpainter":"none"},"render":{"renderer":"none"}}
