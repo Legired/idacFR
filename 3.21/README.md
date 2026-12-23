@@ -1,8 +1,10 @@
 # Initial D THE ARCADE 3.21 : traduction française
 
-Fichier : `IDAC-FR-3.21_99_P.pak` (environ 884 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-3.21_99_P.pak` (environ 904 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `f54841e80add71d82019a97d23f337da4834d17aa57c0ca1963310532651dadb`
+SHA-256 : `480b603d78fa7117535e3631ace9de6c7ab2632d93cfbe7fbc89fdd0456433e0`
+
+> **Mis à jour le 23/12 :** 91 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
 > **Pas encore testé en jeu.** Le pak a été construit et vérifié fichier par fichier, mais personne ne l'a encore lancé sur une 3.21. Si tu le testes, dis-nous ce que ça donne.
 

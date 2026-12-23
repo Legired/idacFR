@@ -1,8 +1,10 @@
 # Initial D THE ARCADE 2.80 : traduction française
 
-Fichier : `IDAC-FR-2.80_99_P.pak` (environ 862 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-2.80_99_P.pak` (environ 881 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `81ba0fb25c9890cf9c96440dbf711411e0286307da947461a9089ca9b0fce95c`
+SHA-256 : `a48040ada6f0d19de40525944967af73c4563bb588ff1d12d9422f5170f12cc1`
+
+> **Mis à jour le 23/12 :** 81 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
 > **Pas encore testé en jeu.** Le pak a été construit et vérifié fichier par fichier, mais personne ne l'a encore lancé sur une 2.80. Si tu le testes, dis-nous ce que ça donne.
 

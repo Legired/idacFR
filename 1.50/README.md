@@ -1,6 +1,10 @@
 # Initial D THE ARCADE 1.50 : traduction française
 
-Fichier : `IDAC-FR-1.50_99_P.pak` (environ 600 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-1.50_99_P.pak` (environ 605 Mo), à télécharger dans les [Releases](../../../releases).
+
+SHA-256 : `10e9a2999b2b6a989d62ead10957f086bbdb22f7fc541ae1267c25362a42ce20`
+
+> **Mis à jour le 23/12 :** 36 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
 ## Ce qui est traduit
 

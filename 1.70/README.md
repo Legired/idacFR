@@ -1,8 +1,10 @@
-﻿# Initial D THE ARCADE 1.70 : traduction française
+# Initial D THE ARCADE 1.70 : traduction française
 
-Fichier : `IDAC-FR-1.70_99_P.pak` (environ 681 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-1.70_99_P.pak` (environ 688 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `3a447fa83648aa29c59a52b3e4e9f39d30c9edb9d6ccd79fd853a4eedcd504dd`
+SHA-256 : `21b48df605fea371b73026e62adc2837b405a3a6ecb6ac64b4e322d97454a740`
+
+> **Mis à jour le 23/12 :** 49 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
 ## Ce qui est traduit
 

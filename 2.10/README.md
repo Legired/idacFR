@@ -1,8 +1,10 @@
 # Initial D THE ARCADE 2.10 : traduction française
 
-Fichier : `IDAC-FR-2.10_99_P.pak` (environ 711 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-2.10_99_P.pak` (environ 729 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `9e551bdaa061164e6484eb70a0200ef96249e20caf8db026bd82cf8c1af6b405`
+SHA-256 : `7a99f508e011b378cab59131f07ae45d8fa75922a2c0a2d7f0c7f9f0f3bbe243`
+
+> **Mis à jour le 23/12 :** 69 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
 > **Mis à jour le 18/12 :** les bandeaux de saison de l'écran des records sont refaits dans un même style (« Saison 3 » était resté en japonais, et « Saison 1 » / « Saison 2 » n'étaient pas écrits pareil). Si tu as téléchargé la version précédente, remplace-la.
 

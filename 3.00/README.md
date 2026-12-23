@@ -1,8 +1,10 @@
 # Initial D THE ARCADE 3.00 : traduction française
 
-Fichier : `IDAC-FR-3.00_99_P.pak` (environ 869 Mo), à télécharger dans les [Releases](../../../releases).
+Fichier : `IDAC-FR-3.00_99_P.pak` (environ 890 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `09b8819352512deb44a1293a71bdca6a60db742f1e0e1751847a9e325194d4de`
+SHA-256 : `df82115daf3aec8e9b64adbb2a84081555c4ba6f2a3143a110426465f5f1da2e`
+
+> **Mis à jour le 23/12 :** 95 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
 > **Pas encore testé en jeu.** Le pak a été construit et vérifié fichier par fichier, mais personne ne l'a encore lancé sur une 3.00. Si tu le testes, dis-nous ce que ça donne.
 
