@@ -2,7 +2,9 @@
 
 Fichier : `IDAC-FR-1.31_99_P.pak` (environ 498 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `24b251dca83a2a7afba9a1740bd96affd80a9a07b210a9680387c379f5d8407a`
+SHA-256 : `3baa187ce058fcc7dcf85490c6564d274f9a06b2284f404de4569debc7cdfcba`
+
+> **Mis à jour le 23/12 (soir) :** textes raccourcis ou recoupés pour qu'ils ne débordent plus de leur cadre. Si tu as téléchargé une version précédente, remplace-la.
 
 > **Pas encore testé en jeu.** Le pak a été construit et vérifié fichier par fichier, mais personne ne l'a encore lancé sur une 1.31. Si tu le testes, dis-nous ce que ça donne.
 

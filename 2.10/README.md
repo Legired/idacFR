@@ -2,7 +2,9 @@
 
 Fichier : `IDAC-FR-2.10_99_P.pak` (environ 729 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `7a99f508e011b378cab59131f07ae45d8fa75922a2c0a2d7f0c7f9f0f3bbe243`
+SHA-256 : `56e295ca08d17458ad1577c5ed6d0998256eec297e77e8386a76aee0b68f06d5`
+
+> **Mis à jour le 23/12 (soir) :** textes raccourcis ou recoupés pour qu'ils ne débordent plus de leur cadre. Si tu as téléchargé une version précédente, remplace-la.
 
 > **Mis à jour le 23/12 :** 69 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 

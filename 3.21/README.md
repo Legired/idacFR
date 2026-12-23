@@ -2,7 +2,9 @@
 
 Fichier : `IDAC-FR-3.21_99_P.pak` (environ 904 Mo), à télécharger dans les [Releases](../../../releases).
 
-SHA-256 : `480b603d78fa7117535e3631ace9de6c7ab2632d93cfbe7fbc89fdd0456433e0`
+SHA-256 : `34f6c6bcdd956cd6520cf2f81a22fe60ef9fc5e90fa24b5ee83728e0c0c4e82a`
+
+> **Mis à jour le 23/12 (soir) :** textes raccourcis ou recoupés pour qu'ils ne débordent plus de leur cadre. Si tu as téléchargé une version précédente, remplace-la.
 
 > **Mis à jour le 23/12 :** 91 images et quelques textes, restés en japonais, sont maintenant traduits. Si tu as téléchargé la version précédente, remplace-la.
 
